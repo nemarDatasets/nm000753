@@ -1,0 +1,60 @@
+# Effect of acute moderate-intensity exercise on the mirror neuron system: role of cardiovascular ﬁtness (fNIRS)
+
+Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+
+## Original description (repository metadata, shortened)
+
+Effect of acute moderate-intensity exercise on the mirror neuron system: role of cardiovascular
+
+## Source
+
+- Repository: mendeley (mendeley:s8tp7d75dw)
+- URL: https://doi.org/10.17632/s8tp7d75dw.1
+- Creators (repository metadata): Xu, Zebo
+- Publication year: 2019
+- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
+- Associated paper: doi:10.3389/fpsyg.2020.00312 (Effect of Acute Moderate-Intensity Exercise on the Mirror Neuron System: Role of Cardiovascular Fitness Level) [dataset config (reviewed)]
+
+## Contents of this copy
+
+- Recordings converted: 66 of 67 selected (nirx files in the release); subjects: 66; total duration: 6.086 h.
+- fNIRS recording files found by the census, by format: {'nirx': 67}. Only the nirx files were converted.
+- Other files in the release, not converted (file type: count, from the census inventory): {'mat': 63, 'nosatflags_wl2': 35, 'nosatflags_wl1': 35, 'jpg': 5}. They stay available from the source repository.
+- Not converted: NIRx side files (.dat, .avg, .set, .inf, .tpl, _config.txt, _probeInfo.mat), the .nosatflags_wl1/.nosatflags_wl2 files (35 recordings; the wavelength data without NIRStar saturation flags; the converted .wl1/.wl2 keep NaN where samples were flagged) and 5 image files. They stay available from the source repository.
+- Tasks (BIDS task labels): unknown.
+- Device (census): NIRx.
+- Wavelengths (census, nm): 760; 850.
+- Signal type (census): raw CW intensity (NIRx .wl1/.wl2).
+- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 1848}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
+
+## Participants
+
+- participants.tsv lists the 66 converted subjects. Only participant_id is given as a column; see the notes below for what the release states about the participants.
+- Each sub- label is one recording (one task session), not one person: the release is a flat folder of date-named NIRx exports without a participant key (header Subject=1 in all files). The paper reports 36 participants who each did an experimental (exercise) and a control session, so most participants appear under two labels that cannot be linked.
+
+## Conversion
+
+- NIRx exports (.hdr + .wl1/.wl2) were written to SNIRF 1.1: channels are the S-D-Mask pairs in S-D-Key order, time = sample index / SamplingRate, events from the header marker table (or .evt file); durations are n/a.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
+- 66 of 66 converted files open with mne.io.read_raw_snirf (MNE-Python).
+- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
+- Notes from the readers: NIRx export: events from hdr; positions (probeInfo.mat) not converted.
+
+## Optode positions
+
+- The converted recording files carry no optode positions. Probe layouts or positions kept in other files of the release (for example probeInfo.mat or layout files) are not converted; optodes.tsv lists the optodes with n/a coordinates.
+- Census position class: (a) MNI / template 3D.
+
+## Events
+
+- 528 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
+- Onsets come from the NIRx header marker table ([Markers] Events, sample column / SamplingRate). In 25 of the 67 recordings the .evt trigger file of the release has the same 8 markers shifted by a constant per-file offset (between -16.8 s and +20.7 s); which timing is correct is not stated by the source. trial_type 1 is the only trigger code.
+- Condition labels found by the census: 1.
+
+## Known gaps
+
+- 1 source file(s) are unusable as released (no signal data, truncated or corrupt file; see the error list below) and are not included.
+- participant identity: recordings cannot be grouped by person (see participants note).
+- 1 recording (2660 full samples followed by NUL padding) is not converted.
+

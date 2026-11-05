@@ -1,0 +1,27 @@
+{
+  "Name": "Effect of acute moderate-intensity exercise on the mirror neuron system: role of cardiovascular ﬁtness (fNIRS)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Xu, Zebo"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.17632/s8tp7d75dw.1",
+    "https://doi.org/10.3389/fpsyg.2020.00312"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "73d18a11e3",
+      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://doi.org/10.17632/s8tp7d75dw.1"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.3389/fpsyg.2020.00312)."
+}
