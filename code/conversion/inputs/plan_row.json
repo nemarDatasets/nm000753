@@ -1,0 +1,18 @@
+{
+ "id": "mendeley_s8tp7d75dw",
+ "cid": "mendeley:s8tp7d75dw",
+ "decision": "convert",
+ "reason": "",
+ "family": "nirx",
+ "fam_order": "3",
+ "hours": "6.18",
+ "participants": "unknown",
+ "format": "nirx",
+ "device": "NIRx",
+ "licence": "CC-BY-4.0",
+ "size_gb": "0.67",
+ "n_files": "807",
+ "bids_compliant": "no",
+ "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/mendeley/s8tp7d75dw",
+ "title": "Effect of acute moderate-intensity exercise on the mirror neuron system: role of cardiovascular \ufb01tness"
+}

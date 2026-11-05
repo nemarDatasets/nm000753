@@ -1,0 +1,5 @@
+VERIFY: RESOLVED
+P1-1 RESOLVED (config route the review accepted) work/mendeley_s8tp7d75dw/bids/README line 33 says "Each sub- label is one recording (one task session), not one person ... The paper reports 36 participants who each did an experimental (exercise) and a control session". Known gaps line 58: "participant identity: recordings cannot be grouped by person". The optional NEEDS_CODE (rec### labels, "identity unknown" in participants.json) is not done. That is not required.
+P1-2 RESOLVED README Events line 52 states that onsets come from the hdr [Markers] table, and that in 25 of 67 recordings the .evt file is shifted by a constant per-file offset (-16.8 s to +20.7 s) and the source does not say which is correct. The optional NEEDS_CODE (evt_sample column, gate-level comparison) is not done.
+Gate: STATE last line gated_ok (2026-11-05T04:11:42Z); verdict GATE_OK, reasons []; 66 subjects (66/67 recordings, the NUL-padded one is listed in known gaps line 59); snapshot 73d18a11e3.
+Subject labels: sub-p001..sub-p066 (converter p### codes replacing date-named stems), not name-like.

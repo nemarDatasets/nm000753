@@ -1,0 +1,12 @@
+{
+ "paper_doi": "10.3389/fpsyg.2020.00312",
+ "participants_note": [
+  "Each sub- label is one recording (one task session), not one person: the release is a flat folder of date-named NIRx exports without a participant key (header Subject=1 in all files). The paper reports 36 participants who each did an experimental (exercise) and a control session, so most participants appear under two labels that cannot be linked."
+ ],
+ "events_note": "Onsets come from the NIRx header marker table ([Markers] Events, sample column / SamplingRate). In 25 of the 67 recordings the .evt trigger file of the release has the same 8 markers shifted by a constant per-file offset (between -16.8 s and +20.7 s); which timing is correct is not stated by the source. trial_type 1 is the only trigger code.",
+ "not_converted_note": "Not converted: NIRx side files (.dat, .avg, .set, .inf, .tpl, _config.txt, _probeInfo.mat), the .nosatflags_wl1/.nosatflags_wl2 files (35 recordings; the wavelength data without NIRStar saturation flags; the converted .wl1/.wl2 keep NaN where samples were flagged) and 5 image files. They stay available from the source repository.",
+ "known_gaps": [
+  "participant identity: recordings cannot be grouped by person (see participants note)",
+  "1 recording (2660 full samples followed by NUL padding) is not converted"
+ ]
+}

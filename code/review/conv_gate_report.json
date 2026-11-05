@@ -1,0 +1,47 @@
+{
+ "id": "mendeley_s8tp7d75dw",
+ "cid": "mendeley:s8tp7d75dw",
+ "validator": {
+  "rc": 0,
+  "errors": 0,
+  "warnings": 1850,
+  "codes": {
+   "warning:SIDECAR_KEY_RECOMMENDED": 1254,
+   "warning:JSON_KEY_RECOMMENDED": 595,
+   "warning:TOO_FEW_AUTHORS": 1
+  },
+  "schema": "1.2.7",
+  "validator": null
+ },
+ "roundtrip": {
+  "n": 67,
+  "ok": 66,
+  "data_exact": 66,
+  "n_times_ok": 66,
+  "time_equal": 66,
+  "mne_ok": 66
+ },
+ "events": {
+  "expected": 528,
+  "tsv": 528,
+  "src_stim_rows": 528,
+  "duplicate_rows": 0,
+  "placeholder_rows": 0,
+  "from_source_events_tsv": 0
+ },
+ "warnings": [
+  "task label unknown"
+ ],
+ "privacy": {
+  "n_files": 402,
+  "findings": 0,
+  "kinds": {},
+  "tokens_checked": 0
+ },
+ "files": 402,
+ "bytes": 45577785,
+ "subjects": 66,
+ "hours": 6.086,
+ "verdict": "GATE_OK",
+ "reasons": []
+}
