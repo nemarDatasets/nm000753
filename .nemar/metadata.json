@@ -1,9 +1,38 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "fNIRS of the mirror neuron system after acute moderate exercise (Xu et al. 2020)",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings acquired with a NIRx system to study how acute moderate-intensity exercise affects the mirror neuron system, and the role of cardiovascular fitness level. The release was converted to BIDS-NIRS (SNIRF) and contains 66 recordings. The original study reports 36 participants who each completed an exercise session and a control session.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx device at wavelengths of 760 and 850 nm. Raw intensity data were converted from NIRx exports to SNIRF, with events taken from the header marker table. No filtering, resampling, or rescaling was applied. Optode positions were not converted.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Xu, Zebo": {}
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "mirror neuron system"
+    },
+    {
+      "term": "acute exercise"
+    },
+    {
+      "term": "cardiovascular fitness"
+    },
+    {
+      "term": "Exercise",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D015444"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.17632/s8tp7d75dw.1",
@@ -26,45 +55,37 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Effect of acute moderate-intensity exercise on the mirror neuron system: role of cardiovascular ﬁtness (fNIRS)",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
-    "43.30 MB (67 files)"
+    "460 MB (660 files)"
   ],
   "formats": [
+    ".avg",
+    ".dat",
+    ".evt",
+    ".hdr",
+    ".inf",
+    ".jpg",
     ".json",
+    ".mat",
+    ".md",
+    ".nosatflags_wl1",
+    ".nosatflags_wl2",
+    ".pdf",
+    ".png",
+    ".py",
+    ".set",
+    ".sh",
     ".snirf",
-    ".tsv"
+    ".tpl",
+    ".tsv",
+    ".txt",
+    ".wl1",
+    ".wl2"
   ],
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings examining how acute moderate-intensity exercise affects the mirror neuron system, and whether cardiovascular fitness level modulates this effect. It comprises 66 continuous-wave NIRx recordings (760 and 850 nm), converted to BIDS-NIRS in SNIRF format. Each subject label corresponds to one recording session; participants completed an exercise and a control session, so recordings cannot be linked by person.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx device at two wavelengths (760 and 850 nm). Event markers were taken from the NIRx header marker table, with 528 events across all runs. Raw NIRx exports were converted to SNIRF 1.1 without filtering, resampling, or rescaling.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "mirror neuron system"
-    },
-    {
-      "term": "acute exercise"
-    },
-    {
-      "term": "cardiovascular fitness"
-    },
-    {
-      "term": "Near-Infrared Spectroscopy"
-    },
-    {
-      "term": "Exercise",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D015444"
-    }
-  ],
-  "source_hash": "0643efee333e0b08bae1c70bb9cabb27ec4ce9d5c378b03d967a2ca2d25c7f9a"
+  "source_hash": "c6793329972f5dd4ac1c827c086bb617dce5fb5802d916bca8d5a80d3114ba75"
 }
