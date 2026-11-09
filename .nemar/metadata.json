@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS of the mirror neuron system after acute moderate exercise (Xu et al. 2020)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings acquired with a NIRx system to study how acute moderate-intensity exercise affects the mirror neuron system, and the role of cardiovascular fitness level. The release was converted to BIDS-NIRS (SNIRF) and contains 66 recordings. The original study reports 36 participants who each completed an exercise session and a control session.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx device at wavelengths of 760 and 850 nm. Raw intensity data were converted from NIRx exports to SNIRF, with events taken from the header marker table. No filtering, resampling, or rescaling was applied. Optode positions were not converted.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings acquired with a NIRx NIRSport system, used to study how acute moderate-intensity exercise affects the mirror neuron system and how cardiovascular fitness level modulates this effect. Participants performed table-setting action execution and observation blocks over frontal and premotor regions after exercise and control sessions. The data are a BIDS-NIRS (SNIRF) conversion of the public Mendeley release and comprise 66 recordings.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRSport device (760 and 850 nm, about 7.81 Hz) using 14 channels. The probe was placed on an NIRS-EEG compatible cap following the 10-10 system over left inferior frontal gyrus, premotor cortex and related regions. Participants completed action execution and observation blocks in experimental (exercise) and control sessions.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -21,6 +21,9 @@
     },
     {
       "term": "cardiovascular fitness"
+    },
+    {
+      "term": "action observation"
     },
     {
       "term": "Exercise",
@@ -87,5 +90,5 @@
     ".wl1",
     ".wl2"
   ],
-  "source_hash": "c6793329972f5dd4ac1c827c086bb617dce5fb5802d916bca8d5a80d3114ba75"
+  "source_hash": "094dfabfd54e02b33eee604d9aa5bfbfbf310d5ee57995fcc63bface13677171"
 }
