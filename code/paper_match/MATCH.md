@@ -2,7 +2,7 @@
 
 - Paper: Zebo XU (first author) (2020). Effect of Acute Moderate-Intensity Exercise on the Mirror Neuron System: Role of Cardiovascular Fitness Level. Frontiers in Psychology. https://doi.org/10.3389/fpsyg.2020.00312
 - Association: confirmed (data statement: data openly available in Mendeley 10.17632/s8tp7d75dw / deposit ReferencesAndLinks https://doi.org/10.17632/s8tp7d75dw.1 (Mendeley record with t [...]; N: 36 participants, each in experimental, control and acute-exercise sessions / deposit 66 sub-* labels = 66 recordings (66 of 67 converted), not people; no par [...]; task: table-setting action execution (EXEC) and observation (OBS) blocks / deposit TaskName unknown; device: NIRSport (NIRx), 8 sources x 8 detectors, 14 channels, 7.81 Hz / deposit NIRSport 8x8; 7 sources, 8 detectors in the probe; 14 pairs; 7.8125 Hz; 760/850; authors: Zebo Xu (first author) / deposit Authors: Xu, Zebo).
-- Match made by the facts lane against commit 59b448f52bb56771999766a388a6661d6f18d803; written into the deposit by the paperenrich writer lane (subagent 9150a19c).
+- Checked against commit 59b448f52bb5 of this dataset.
 - Licence of the copy used: CC-BY.
 - Quotes are verbatim from the paper/report; quotes that the privacy screen flags are withheld (source/page kept).
 - Verdicts: agree = same value; fill = stated by the paper/report, missing in the deposit; disagree = different value (the data are kept; see README Known issues).
