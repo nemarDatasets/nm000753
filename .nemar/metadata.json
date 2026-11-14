@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS of the mirror neuron system after acute moderate exercise in healthy college students (Xu et al. 2020)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of the mirror neuron system in healthy college students after acute moderate-intensity exercise. Recordings were made with a NIRx NIRSport system (760/850 nm, 14 channels) during table-setting action execution and observation blocks. This copy is a BIDS-NIRS (SNIRF) conversion of the public Mendeley Data release, with 66 recordings that cannot be linked to individual participants.",
-  "methods_description": "fNIRS was recorded with a NIRx NIRSport device (8 sources by 8 detectors, 14 channels, 7.81 Hz, wavelengths 760 and 850 nm). The probes were placed over left frontal and premotor regions using the 10-10 system. Participants completed experimental (exercise) and control sessions with table-setting action execution and observation blocks.",
+  "description": "This dataset contains fNIRS recordings of the mirror neuron system in healthy college students after acute moderate-intensity exercise, compared with a control session. Data were acquired with a NIRx NIRSport system (760/850 nm, 14 channels) over frontal and premotor regions during table-setting action execution and observation. This copy is a BIDS-NIRS (SNIRF) conversion of a public Mendeley release, with 66 recordings.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRSport (8 sources x 8 detectors, 14 channels, 7.81 Hz, wavelengths 760 and 850 nm) using a 10-10 system cap montage over left inferior frontal gyrus, premotor cortex and adjacent regions. Participants performed action execution and observation blocks after exercise and control sessions. Raw intensity data were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -85,5 +85,15 @@
     ".wl1",
     ".wl2"
   ],
-  "source_hash": "ee8bb537407f2d24ecdedd07afd76b00346e23227f0287f608eca4bb1e5c322d"
+  "funding_references": [
+    {
+      "funder_name": "National Social Science Foundation of China",
+      "award_number": "18BTY055"
+    },
+    {
+      "funder_name": "Philosophy and Social Science Program of Guangdong",
+      "award_number": "GD17CTY04"
+    }
+  ],
+  "source_hash": "a64b94babaa4d87c614099e119db50429cebcf676de1d39e91bf8aff1c5538bf"
 }
