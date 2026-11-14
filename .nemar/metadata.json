@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS of the mirror neuron system after acute moderate exercise (Xu et al. 2020)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings acquired with a NIRx NIRSport system, used to study how acute moderate-intensity exercise affects the mirror neuron system and how cardiovascular fitness level modulates this effect. Participants performed table-setting action execution and observation blocks over frontal and premotor regions after exercise and control sessions. The data are a BIDS-NIRS (SNIRF) conversion of the public Mendeley release and comprise 66 recordings.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRSport device (760 and 850 nm, about 7.81 Hz) using 14 channels. The probe was placed on an NIRS-EEG compatible cap following the 10-10 system over left inferior frontal gyrus, premotor cortex and related regions. Participants completed action execution and observation blocks in experimental (exercise) and control sessions.",
+  "title": "fNIRS of the mirror neuron system after acute moderate exercise in healthy college students (Xu et al. 2020)",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of the mirror neuron system in healthy college students after acute moderate-intensity exercise. Recordings were made with a NIRx NIRSport system (760/850 nm, 14 channels) during table-setting action execution and observation blocks. This copy is a BIDS-NIRS (SNIRF) conversion of the public Mendeley Data release, with 66 recordings that cannot be linked to individual participants.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRSport device (8 sources by 8 detectors, 14 channels, 7.81 Hz, wavelengths 760 and 850 nm). The probes were placed over left frontal and premotor regions using the 10-10 system. Participants completed experimental (exercise) and control sessions with table-setting action execution and observation blocks.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -29,11 +29,6 @@
       "term": "Exercise",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D015444"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -90,5 +85,5 @@
     ".wl1",
     ".wl2"
   ],
-  "source_hash": "094dfabfd54e02b33eee604d9aa5bfbfbf310d5ee57995fcc63bface13677171"
+  "source_hash": "ee8bb537407f2d24ecdedd07afd76b00346e23227f0287f608eca4bb1e5c322d"
 }
