@@ -26,5 +26,9 @@
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.3389/fpsyg.2020.00312).",
   "EthicsApprovals": [
     "The protocol was approved by the Ethics Committee of Guangzhou Sport University."
+  ],
+  "Funding": [
+    "National Social Science Foundation of China (Grant No. 18BTY055)",
+    "Philosophy and Social Science Program of Guangdong (Grant No. GD17CTY04)"
   ]
 }
