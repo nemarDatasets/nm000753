@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS of the mirror neuron system after acute moderate exercise in healthy college students (Xu et al. 2020)",
-  "description": "This dataset contains fNIRS recordings of the mirror neuron system in healthy college students after acute moderate-intensity exercise, compared with a control session. Data were acquired with a NIRx NIRSport system (760/850 nm, 14 channels) over frontal and premotor regions during table-setting action execution and observation. This copy is a BIDS-NIRS (SNIRF) conversion of a public Mendeley release, with 66 recordings.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRSport (8 sources x 8 detectors, 14 channels, 7.81 Hz, wavelengths 760 and 850 nm) using a 10-10 system cap montage over left inferior frontal gyrus, premotor cortex and adjacent regions. Participants performed action execution and observation blocks after exercise and control sessions. Raw intensity data were converted to SNIRF without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings used to study how acute moderate-intensity exercise affects the mirror neuron system in healthy college students. The recordings were made with an NIRx NIRSport system during table-setting action execution and observation blocks, and are converted to BIDS-NIRS (SNIRF) from a public Mendeley Data release. The accompanying paper examines the role of cardiovascular fitness level in these effects.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRSport system (14 channels, 760/850 nm, about 7.81 Hz) over left inferior frontal gyrus, premotor cortex and related regions, with a montage based on the 10-10 system. Participants completed experimental (exercise) and control sessions with action execution and observation blocks. Raw NIRx continuous-wave intensity files were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -29,6 +29,11 @@
       "term": "Exercise",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D015444"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -51,6 +56,16 @@
       "identifier": "https://nemar.org/dataset/nm000753",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    }
+  ],
+  "funding_references": [
+    {
+      "funder_name": "National Social Science Foundation of China",
+      "award_number": "18BTY055"
+    },
+    {
+      "funder_name": "Philosophy and Social Science Program of Guangdong",
+      "award_number": "GD17CTY04"
     }
   ],
   "resource_type_general": "Dataset",
@@ -85,15 +100,5 @@
     ".wl1",
     ".wl2"
   ],
-  "funding_references": [
-    {
-      "funder_name": "National Social Science Foundation of China",
-      "award_number": "18BTY055"
-    },
-    {
-      "funder_name": "Philosophy and Social Science Program of Guangdong",
-      "award_number": "GD17CTY04"
-    }
-  ],
-  "source_hash": "a64b94babaa4d87c614099e119db50429cebcf676de1d39e91bf8aff1c5538bf"
+  "source_hash": "fc92c3683b4865ad0178d60ddbee843aaa1571698f4e35441b9c2f62a84244b1"
 }
