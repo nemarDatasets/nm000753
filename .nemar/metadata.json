@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS of the mirror neuron system after acute moderate exercise in healthy college students (Xu et al. 2020)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings used to study how acute moderate-intensity exercise affects the mirror neuron system in healthy college students. The recordings were made with an NIRx NIRSport system during table-setting action execution and observation blocks, and are converted to BIDS-NIRS (SNIRF) from a public Mendeley Data release. The accompanying paper examines the role of cardiovascular fitness level in these effects.",
-  "methods_description": "fNIRS was recorded with a NIRx NIRSport system (14 channels, 760/850 nm, about 7.81 Hz) over left inferior frontal gyrus, premotor cortex and related regions, with a montage based on the 10-10 system. Participants completed experimental (exercise) and control sessions with action execution and observation blocks. Raw NIRx continuous-wave intensity files were converted to SNIRF without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings investigating how acute moderate-intensity exercise affects the mirror neuron system in healthy college students. Participants performed table-setting action execution and observation blocks after exercise and control sessions, with cardiovascular fitness as a factor of interest. The data are a BIDS-NIRS (SNIRF) conversion of a public Mendeley release, recorded with a NIRx NIRSport system at 760 and 850 nm.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRSport (8 sources x 8 detectors, 14 channels, 7.81 Hz, 760/850 nm) placed over left frontal and premotor regions per the 10-10 system. Participants completed experimental (exercise) and control sessions with action execution and observation blocks. NIRx exports were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -26,14 +26,7 @@
       "term": "action observation"
     },
     {
-      "term": "Exercise",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D015444"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "action execution"
     }
   ],
   "related_identifiers": [
@@ -100,5 +93,5 @@
     ".wl1",
     ".wl2"
   ],
-  "source_hash": "fc92c3683b4865ad0178d60ddbee843aaa1571698f4e35441b9c2f62a84244b1"
+  "source_hash": "5890503e75ba9c9cda007dced8661079ffc4357f52a32012f5cf23e1b0a94a53"
 }
