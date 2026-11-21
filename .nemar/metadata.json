@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS of the mirror neuron system after acute moderate exercise in healthy college students (Xu et al. 2020)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings acquired with a NIRx NIRSport system to study the mirror neuron system after acute moderate-intensity exercise in healthy college students. Participants performed table-setting action execution and observation blocks in exercise and control sessions, and the study examined the role of cardiovascular fitness. The data are a BIDS-NIRS (SNIRF) conversion of a public Mendeley release, comprising 66 recordings of raw continuous-wave intensity at 760 and 850 nm.",
-  "methods_description": "fNIRS was recorded with a NIRx NIRSport (8 sources x 8 detectors, 14 channels, 7.81 Hz, wavelengths 760/850 nm) using a 10-10 system montage over left frontal and premotor regions. Participants performed action execution and observation of table-setting after experimental (exercise) and control sessions. NIRx exports were converted to SNIRF without filtering or resampling.",
+  "title": "Effect of acute moderate-intensity exercise on the mirror neuron system: role of cardiovascular fitness (fNIRS)",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of the mirror neuron system in healthy college students. Recordings were made after acute moderate-intensity exercise and in control sessions, with action execution and observation blocks of a table-setting task. The data are a BIDS-NIRS (SNIRF) conversion of a public Mendeley release, and the associated study examines the role of cardiovascular fitness level.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRSport system (760 and 850 nm, about 7.81 Hz, 14 channels over left inferior frontal gyrus, premotor cortex and related regions, placed with the 10-10 system). Participants performed table-setting action execution and observation blocks in experimental (exercise) and control sessions. Raw NIRx continuous-wave intensity files were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -29,11 +29,6 @@
       "term": "Exercise",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D015444"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -100,5 +95,5 @@
     ".wl1",
     ".wl2"
   ],
-  "source_hash": "58475eec9a74866548491525c2cf00540a73e490b3e30e5a31ab806bea9a3623"
+  "source_hash": "221f34c05846d87a748f763c1b1bb416bb2748cfd1ae65c879e5160ae9c72337"
 }
