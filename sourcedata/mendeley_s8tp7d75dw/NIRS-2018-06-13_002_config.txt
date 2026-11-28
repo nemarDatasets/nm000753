@@ -1,1 +1,11 @@
-/annex/objects/SHA256E-s345--01bfdea919927bdacb63a88a0f882d1a91d2c08348d2873e925d1aa946cb70c0.txt
+raw_data_name='NIRS-2018-06-13_002';
+Subject=1
+SamplingRate=7.81250; 
+waveLength_N=2; 
+Wavelengths=[760	850]; 
+source_N=8;
+detector_N=8;
+time_point_N=2598;
+source_detector_key=[1 2 3 4 5 6 7 8 0 0 0 0 0 0 0 0;...
+                     0 0 0 0 0 0 0 0 1 2 3 4 5 6 7 8];
+probeInfo_file='C:\NIRx\Montages\MNS_8x8\Standard_probeInfo.mat';

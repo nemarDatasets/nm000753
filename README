@@ -39,7 +39,6 @@ Effect of acute moderate-intensity exercise on the mirror neuron system: role of
 - NIRx exports (.hdr + .wl1/.wl2) were written to SNIRF 1.1: channels are the S-D-Mask pairs in S-D-Key order, time = sample index / SamplingRate, events from the header marker table (or .evt file); durations are n/a.
 - Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
-- 66 of 66 converted files open with mne.io.read_raw_snirf (MNE-Python).
 - Notes from the readers: NIRx export: events from hdr; positions (probeInfo.mat) not converted.
 
 ## Optode positions
@@ -83,3 +82,6 @@ Effect of acute moderate-intensity exercise on the mirror neuron system: role of
 
 - Paper/report check, placement.n_sources: the paper states 8 (doi:10.3389/fpsyg.2020.00312, page 5, paragraph 36); the deposited data show 7. The data were kept as released (raw data are the reference).
 - Paper/report check, participants.n: the paper states 36 (doi:10.3389/fpsyg.2020.00312, page 3, paragraph 18); the deposited data show 66 (match note: 36 people, each recorded in several sessions; the deposit's 66 sub- labels are recordings). The data were kept as released (raw data are the reference).
+## SNIRF container notes
+- Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered.
+- All 66 files open with `mne.io.read_raw_snirf` (MNE-Python 1.13.2) and pass the pysnirf2 validator; the data arrays are identical to the previous version.
