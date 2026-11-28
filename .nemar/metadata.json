@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Effect of acute moderate-intensity exercise on the mirror neuron system: role of cardiovascular fitness (fNIRS)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of the mirror neuron system in healthy college students. Recordings were made after acute moderate-intensity exercise and in control sessions, with action execution and observation blocks of a table-setting task. The data are a BIDS-NIRS (SNIRF) conversion of a public Mendeley release, and the associated study examines the role of cardiovascular fitness level.",
-  "methods_description": "fNIRS was recorded with a NIRx NIRSport system (760 and 850 nm, about 7.81 Hz, 14 channels over left inferior frontal gyrus, premotor cortex and related regions, placed with the 10-10 system). Participants performed table-setting action execution and observation blocks in experimental (exercise) and control sessions. Raw NIRx continuous-wave intensity files were converted to SNIRF without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of the mirror neuron system in healthy college students after acute moderate-intensity exercise. It was collected to examine how cardiovascular fitness level modulates mirror neuron system activity during table-setting action execution and observation. The data are a BIDS-NIRS (SNIRF) conversion of a public Mendeley release, with 66 recordings acquired using a NIRx NIRSport system at 760 and 850 nm.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRSport (7 sources, 8 detectors, 14 channels, 7.8125 Hz, wavelengths 760/850 nm) over left frontal and premotor regions, positioned according to the 10-10 system. Participants performed action execution and observation blocks after exercise and control sessions. Raw NIRx files were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -26,9 +26,7 @@
       "term": "action observation"
     },
     {
-      "term": "Exercise",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D015444"
+      "term": "action execution"
     }
   ],
   "related_identifiers": [
@@ -93,7 +91,8 @@
     ".tsv",
     ".txt",
     ".wl1",
-    ".wl2"
+    ".wl2",
+    ".yml"
   ],
-  "source_hash": "221f34c05846d87a748f763c1b1bb416bb2748cfd1ae65c879e5160ae9c72337"
+  "source_hash": "174d85a303efc0ca3d4ee56008f28888ab4938f7f09d513418880e4f9816da32"
 }
