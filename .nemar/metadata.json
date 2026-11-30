@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Effect of acute moderate-intensity exercise on the mirror neuron system: role of cardiovascular fitness (fNIRS)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of the mirror neuron system in healthy college students after acute moderate-intensity exercise. It was collected to examine how cardiovascular fitness level modulates mirror neuron system activity during table-setting action execution and observation. The data are a BIDS-NIRS (SNIRF) conversion of a public Mendeley release, with 66 recordings acquired using a NIRx NIRSport system at 760 and 850 nm.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRSport (7 sources, 8 detectors, 14 channels, 7.8125 Hz, wavelengths 760/850 nm) over left frontal and premotor regions, positioned according to the 10-10 system. Participants performed action execution and observation blocks after exercise and control sessions. Raw NIRx files were converted to SNIRF without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of the mirror neuron system in healthy college students after acute moderate-intensity exercise. It was collected to examine how cardiovascular fitness level modulates mirror neuron system activity during table-setting action execution and observation. The data are a BIDS-NIRS (SNIRF) conversion of a public Mendeley Data release, recorded with an NIRx NIRSport system (760/850 nm).",
+  "methods_description": "fNIRS was recorded with an NIRx NIRSport continuous-wave system at about 7.81 Hz and wavelengths of 760 and 850 nm. The probe had 14 channels and was placed over left frontal and premotor regions using the 10-10 system. Participants performed action execution and observation blocks of table-setting after experimental (exercise) and control sessions. The original NIRx exports were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -67,7 +67,7 @@
     "nirs"
   ],
   "sizes": [
-    "460 MB (660 files)"
+    "503 MB (726 files)"
   ],
   "formats": [
     ".avg",
@@ -94,5 +94,5 @@
     ".wl2",
     ".yml"
   ],
-  "source_hash": "174d85a303efc0ca3d4ee56008f28888ab4938f7f09d513418880e4f9816da32"
+  "source_hash": "58f7f92ca4ffeab2ffb5cfba0d90ab6cb26e92d0201256ed0582602718d6fd27"
 }
