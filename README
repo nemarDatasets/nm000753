@@ -23,9 +23,9 @@ Xu, Zebo. "Effect of acute moderate-intensity exercise on the mirror neuron syst
 - Associated paper: doi:10.3389/fpsyg.2020.00312 (Effect of Acute Moderate-Intensity Exercise on the Mirror Neuron System: Role of Cardiovascular Fitness Level) [dataset config (reviewed)]
 
 
-## Licence and ethics status (2026-12-01)
+## Licence and ethics status (2026-12-02)
 
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
 - Ethics approvals recorded in dataset_description.json: The protocol was approved by the Ethics Committee of Guangzhou Sport University..
 
 
@@ -48,7 +48,7 @@ Xu, Zebo. "Effect of acute moderate-intensity exercise on the mirror neuron syst
 ## Participants
 
 - participants.tsv lists the 66 converted subjects. Only participant_id is given as a column; see the notes below for what the release states about the participants.
-- Each sub- label is one recording (one task session), not one person: the release is a flat folder of date-named NIRx exports without a participant key (header Subject=1 in all files). The paper reports 36 participants who each did an experimental (exercise) and a control session, so most participants appear under two labels that cannot be linked.
+- Each sub- label is one recording (one task session), not one person: the release is a flat folder of date-named NIRx exports without a participant key (header Subject=1 in all files). The paper reports 36 individuals who each completed an experimental (exercise) and a control session, so most individuals appear under two recording labels that cannot be linked.
 
 ## Conversion
 
@@ -76,7 +76,7 @@ Xu, Zebo. "Effect of acute moderate-intensity exercise on the mirror neuron syst
 
 ## Source data, code and quality checks (version 1.0.1)
 
-- sourcedata/mendeley_s8tp7d75dw/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- sourcedata/mendeley_s8tp7d75dw/: the original release files original data archive (auxiliary document/image files removed) (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 1 outlier recordings.
