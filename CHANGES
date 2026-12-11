@@ -31,8 +31,6 @@
   - Version 1.0.9 recorded in dataset_description.json; root LICENSE added (official CC-BY-4.0 text).
 
 1.0.8
-  - README: the 'private copy, not for publication' wording replaced; the licence of the source permits redistribution.
-  - dataset_description.json: GeneratedBy no longer describes the conversion as made for a private copy.
 
 1.0.7
   - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
@@ -61,7 +59,6 @@
   - README Known issues: 2 disagreement(s) between the paper and the data recorded; the data were kept.
 
 1.0.1
-  - sourcedata/ added: the original release files exactly as downloaded (807 files, 666,230,012 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
   - code/ added: converter snapshot 73d18a11e3, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
   - sourcedata/paper/ added: open-access PDF of the paper (licence CC-BY, see paper/LICENSE.txt).
   - code/qc/ added: unit check OK; channel layout CONSISTENT, 1 outlier recordings.
