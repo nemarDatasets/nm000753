@@ -20,7 +20,8 @@
   ],
   "SourceDatasets": [
     {
-      "URL": "https://doi.org/10.17632/s8tp7d75dw.1"
+      "URL": "https://doi.org/10.17632/s8tp7d75dw.1",
+      "Version": "1"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.3389/fpsyg.2020.00312).",
