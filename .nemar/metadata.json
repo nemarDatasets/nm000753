@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Effect of acute moderate-intensity exercise on the mirror neuron system: role of cardiovascular ﬁtness",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings investigating how acute moderate-intensity exercise affects the mirror neuron system, and the role of cardiovascular fitness in this effect. Participants completed table-setting action execution and observation blocks while signals were recorded with a NIRx NIRSport 8x8 system (760/850 nm, 7.8125 Hz, 14 channels). This is a BIDS-NIRS (SNIRF) conversion of the public Mendeley Data release, comprising 66 recordings.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRSport (8 sources x 8 detectors, 14 channels, 760 and 850 nm, 7.8125 Hz) over left inferior frontal gyrus and premotor regions, placed according to the 10-10 system. Participants performed action execution and action observation blocks in experimental (exercise) and control sessions. NIRx exports were converted to SNIRF without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings examining how acute moderate-intensity exercise affects the mirror neuron system, and the role of cardiovascular fitness level. Recordings were acquired with a NIRx NIRSport 8x8 system at 7.8125 Hz (760/850 nm) during action execution and observation blocks. The data are a BIDS-NIRS (SNIRF) conversion of the public Mendeley Data release, comprising 66 recordings (one per session, not per person). The associated paper reports 36 individuals who each completed exercise and control sessions; recordings cannot be linked to individuals.",
+  "methods_description": "fNIRS data were recorded with a NIRx NIRSport system (8x8 configuration; the deposited probe lists 7 sources and 8 detectors forming 14 channels) at 7.8125 Hz using wavelengths of 760 and 850 nm. The montage followed the 10-10 system over left inferior frontal gyrus and premotor cortex regions. Participants performed table-setting action execution and observation blocks in exercise and control sessions. NIRx exports were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -17,7 +17,10 @@
       "term": "mirror neuron system"
     },
     {
-      "term": "acute exercise"
+      "term": "Exercise",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D015444"
     },
     {
       "term": "cardiovascular fitness"
@@ -27,11 +30,6 @@
     },
     {
       "term": "action execution"
-    },
-    {
-      "term": "Exercise",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D015444"
     }
   ],
   "related_identifiers": [
@@ -79,6 +77,7 @@
     ".dat",
     ".evt",
     ".hdr",
+    ".html",
     ".inf",
     ".json",
     ".mat",
@@ -96,5 +95,5 @@
     ".wl2",
     ".yml"
   ],
-  "source_hash": "ed68e957f67ed8904a4a3fd37ebdbc0084b1d91fa21abaedba6e29c97c29168f"
+  "source_hash": "70fb93a4e6df6d5214eeebdc0f23c50fdfa084880aabfe80168e76e3539c564b"
 }
