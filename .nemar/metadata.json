@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Effect of acute moderate-intensity exercise on the mirror neuron system: role of cardiovascular ﬁtness",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings examining how acute moderate-intensity exercise affects the mirror neuron system, and the role of cardiovascular fitness level. Recordings were acquired with a NIRx NIRSport 8x8 system at 7.8125 Hz (760/850 nm) during action execution and observation blocks. The data are a BIDS-NIRS (SNIRF) conversion of the public Mendeley Data release, comprising 66 recordings (one per session, not per person). The associated paper reports 36 individuals who each completed exercise and control sessions; recordings cannot be linked to individuals.",
-  "methods_description": "fNIRS data were recorded with a NIRx NIRSport system (8x8 configuration; the deposited probe lists 7 sources and 8 detectors forming 14 channels) at 7.8125 Hz using wavelengths of 760 and 850 nm. The montage followed the 10-10 system over left inferior frontal gyrus and premotor cortex regions. Participants performed table-setting action execution and observation blocks in exercise and control sessions. NIRx exports were converted to SNIRF without filtering or resampling.",
+  "description": "This dataset contains fNIRS recordings acquired with a NIRx NIRSport system (8 sources x 8 detectors, 14 channels, 7.8125 Hz) to examine how acute moderate-intensity exercise affects the mirror neuron system, and how this depends on cardiovascular fitness. Participants performed table-setting action execution and observation blocks over frontal and premotor regions. This copy is a signal-identical BIDS-NIRS (SNIRF) conversion of a public Mendeley Data release, comprising 66 recordings.",
+  "methods_description": "Continuous-wave fNIRS (760 and 850 nm) was recorded with a NIRx NIRSport 8x8 system at 7.8125 Hz. The montage followed the 10-10 system with reference to Cz, over left inferior frontal gyrus, premotor cortex and related regions. Participants completed experimental (exercise) and control sessions with action execution and observation blocks. Raw NIRx exports were converted to SNIRF without filtering, resampling or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -73,27 +73,15 @@
     "503 MB (726 files)"
   ],
   "formats": [
-    ".avg",
-    ".dat",
-    ".evt",
-    ".hdr",
     ".html",
-    ".inf",
     ".json",
-    ".mat",
     ".md",
-    ".nosatflags_wl1",
-    ".nosatflags_wl2",
     ".py",
-    ".set",
     ".sh",
     ".snirf",
-    ".tpl",
     ".tsv",
     ".txt",
-    ".wl1",
-    ".wl2",
     ".yml"
   ],
-  "source_hash": "70fb93a4e6df6d5214eeebdc0f23c50fdfa084880aabfe80168e76e3539c564b"
+  "source_hash": "ea3de3dbfd1d76e8ed891757e8e2d0fbe5ac859211a990e079a4df17cce8a964"
 }
