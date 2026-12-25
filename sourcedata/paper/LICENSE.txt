@@ -1,9 +1,0 @@
-Paper: Effect of Acute Moderate-Intensity Exercise on the Mirror Neuron System: Role of Cardiovascular Fitness Level
-DOI: https://doi.org/10.3389/fpsyg.2020.00312
-Journal / year: Frontiers in Psychology 2020
-File: 10.3389_fpsyg.2020.00312.pdf (sha256 211392005b25e603388035e4831c1bbf553a2f684019d14cd92200211f22a4f6, 2233302 bytes)
-Downloaded from: https://www.frontiersin.org/articles/10.3389/fpsyg.2020.00312/pdf (final URL https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2020.00312/pdf)
-Version: publishedVersion
-Licence: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.
-Source of the licence statement: OpenAlex work https://openalex.org/W3008324466 location https://doi.org/10.3389/fpsyg.2020.00312 field "license" = 'cc-by'; retrieved 2026-11-05T11:17:59Z.
-The PDF is included unchanged. Please cite the paper; the licence terms above apply to this file.
