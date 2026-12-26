@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Effect of acute moderate-intensity exercise on the mirror neuron system: role of cardiovascular ﬁtness",
-  "description": "Raw fNIRS recordings of table-setting action execution and observation, acquired before and after acute moderate-intensity exercise or rest, to study the mirror neuron system and the role of cardiovascular fitness. The subset contains 66 recordings in 32 provisional participant groups, drawn from a 36-person study. Recordings use a NIRSport system with 14 source-detector pairs at 760 and 850 nm and are converted to BIDS-NIRS in SNIRF format.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRSport system at 7.8125 Hz. Each of 14 measurement pairs gave two wavelength channels (760 and 850 nm), 28 channels in total. The probe covered the left inferior frontal gyrus, premotor cortex and parietal regions, with the cap centered at Cz. Participants performed table-setting execution and observation tasks before and after exercise or rest. Data were converted from NIRx to SNIRF without filtering or resampling.",
+  "description": "Raw fNIRS recordings of a table-setting action execution and observation task, collected before and after acute moderate-intensity exercise or rest to study the mirror neuron system and the role of cardiovascular fitness. This BIDS subset holds 66 recordings grouped into 32 provisional participant groups (based on original folder labels; one group may be a repeat), from a 36-person study. The subset does not cover all 36 participants, and participant-level analyses or person-level train/test splits require confirmation from the study team. Each recording has 28 continuous-wave channels at 760 and 850 nm, covering frontal and parietal sensorimotor regions.",
+  "methods_description": "fNIRS was recorded with a NIRSport system at 7.8125 Hz using 14 source-detector pairs (28 channels at 760 and 850 nm), with the cap centered at Cz over the left inferior frontal gyrus, premotor cortex and parietal regions. Participants performed table-setting execution and observation before and after exercise or rest. Data were converted from NIRx to SNIRF/BIDS without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -17,10 +17,10 @@
       "term": "mirror neuron system"
     },
     {
-      "term": "Exercise",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D015444"
+      "term": "mirror neurons"
+    },
+    {
+      "term": "acute exercise"
     },
     {
       "term": "cardiovascular fitness"
@@ -30,6 +30,20 @@
     },
     {
       "term": "action execution"
+    },
+    {
+      "term": "table-setting"
+    },
+    {
+      "term": "near-infrared spectroscopy"
+    },
+    {
+      "term": "motor cortex"
+    },
+    {
+      "term": "Exercise",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D015444"
     }
   ],
   "related_identifiers": [
@@ -83,5 +97,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "52b66e0bf362cc38020440726991203e559429ba4855923826f39ec3ed53d1f9"
+  "source_hash": "c71e98e9adf4a5e9438203824a7924a9ed3ffbdcaf7dc0de43c03ab33f738f11"
 }
