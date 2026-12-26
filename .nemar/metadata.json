@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Effect of acute moderate-intensity exercise on the mirror neuron system: role of cardiovascular ﬁtness",
-  "description": "Raw functional near-infrared spectroscopy (fNIRS) recordings of a table-setting action execution and observation task, acquired before and after acute moderate-intensity cycling or rest. The study examined how cardiovascular fitness relates to exercise effects on the mirror neuron system. The dataset contains 66 recordings converted from NIRx exports to SNIRF, with 28 continuous-wave channels (760 and 850 nm) per recording.",
-  "methods_description": "Recordings were acquired with a NIRSport system (NIRx) at 7.8125 Hz, using 14 selected source-detector pairs with two wavelengths (760 and 850 nm). The cap was centered at Cz and covered the left inferior frontal gyrus, premotor cortex, and parietal regions. Participants performed table-setting execution and observation tasks before and after cycling or rest. Data were converted from NIRx exports to SNIRF without filtering or resampling.",
+  "description": "Raw fNIRS recordings from a study of how acute moderate-intensity exercise affects the mirror neuron system, with attention to cardiovascular fitness level. The subset contains 66 table-setting recordings (execution and observation, before and after exercise or rest) in 32 provisional participant groups. Data were acquired with a NIRSport system at 7.8125 Hz, with 28 channels per recording at 760 and 850 nm, and converted to BIDS-NIRS in SNIRF format.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRSport continuous-wave system. The selected montage had seven sources and eight detectors forming 14 measurement pairs, each at 760 and 850 nm (28 channels), sampled at 7.8125 Hz. Participants performed table-setting execution and observation tasks before and after exercise (ses-exp) or rest (ses-ctrl). Conversion to SNIRF used the NIRx channel mask and applied no filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -27,11 +27,6 @@
     },
     {
       "term": "action execution"
-    },
-    {
-      "term": "Exercise",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D015444"
     }
   ],
   "related_identifiers": [
@@ -85,5 +80,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "633b47fbf788d41fc690b20add7aab090236d88a6ea271545b3b8c07568422cc"
+  "source_hash": "2c0154d7cdc6f0ebdb67dcc347fb5a36ffb9b051a9d1378bf8acbc137006b92d"
 }
