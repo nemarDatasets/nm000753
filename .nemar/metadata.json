@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Effect of acute moderate-intensity exercise on the mirror neuron system: role of cardiovascular ﬁtness",
-  "description": "Raw fNIRS recordings from a study of how acute moderate-intensity exercise affects the mirror neuron system, with attention to cardiovascular fitness level. The dataset has 66 table-setting recordings converted from NIRx NIRSport exports to SNIRF. Each recording has 28 continuous-wave channels at 760 and 850 nm, sampled at 7.8125 Hz. Recording labels cannot be mapped reliably to participants, and event timing and condition labels are uncertain.",
-  "methods_description": "Data were acquired with a NIRx NIRSport system using eight sources and eight detectors. The selected montage has 14 measurement pairs, each recorded at 760 and 850 nm, giving 28 channels per recording at 7.8125 Hz. Participants performed a table-setting protocol that included executing and observing actions before and after cycling or rest. Recordings were converted to SNIRF without filtering or resampling.",
+  "description": "Raw functional near-infrared spectroscopy (fNIRS) recordings from a study of how acute moderate-intensity exercise affects the mirror neuron system, with attention to cardiovascular fitness level. The dataset has 66 table-setting recordings converted from NIRx exports to SNIRF in BIDS format. Each recording includes channel, event, and optode tables, and 28 continuous-wave channels at 760 and 850 nm.",
+  "methods_description": "Data were acquired with a NIRx NIRSport system (eight sources, eight detectors) at 7.8125 Hz. The selected montage has 14 measurement pairs, each with two wavelengths (760 and 850 nm), giving 28 channels per recording. Participants performed a table-setting protocol that included executing and observing actions before and after cycling or rest. Recordings were converted to SNIRF using the NIRx channel mask, with no filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -29,7 +29,7 @@
       "term": "action observation"
     },
     {
-      "term": "table-setting task"
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -83,5 +83,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "5da613b126fa68a68a6a2bc95996ea5592bc226cd5967134962fc82c258e6aa7"
+  "source_hash": "0d4337793d7742e0f1851824d1ffda8fcda874ea68478adac8fcbd8aba941dd3"
 }
