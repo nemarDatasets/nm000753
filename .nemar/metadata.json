@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Effect of acute moderate-intensity exercise on the mirror neuron system: role of cardiovascular ﬁtness",
-  "description": "Raw functional near-infrared spectroscopy (fNIRS) recordings from a study of how acute moderate-intensity exercise affects the mirror neuron system, with attention to cardiovascular fitness level. The dataset has 66 table-setting recordings converted from NIRx exports to SNIRF in BIDS format. Each recording includes channel, event, and optode tables, and 28 continuous-wave channels at 760 and 850 nm.",
-  "methods_description": "Data were acquired with a NIRx NIRSport system (eight sources, eight detectors) at 7.8125 Hz. The selected montage has 14 measurement pairs, each with two wavelengths (760 and 850 nm), giving 28 channels per recording. Participants performed a table-setting protocol that included executing and observing actions before and after cycling or rest. Recordings were converted to SNIRF using the NIRx channel mask, with no filtering or resampling.",
+  "description": "Raw functional near-infrared spectroscopy (fNIRS) recordings of a table-setting action execution and observation task, acquired before and after acute moderate-intensity cycling or rest. The study examined how cardiovascular fitness relates to exercise effects on the mirror neuron system. The dataset contains 66 recordings converted from NIRx exports to SNIRF, with 28 continuous-wave channels (760 and 850 nm) per recording.",
+  "methods_description": "Recordings were acquired with a NIRSport system (NIRx) at 7.8125 Hz, using 14 selected source-detector pairs with two wavelengths (760 and 850 nm). The cap was centered at Cz and covered the left inferior frontal gyrus, premotor cortex, and parietal regions. Participants performed table-setting execution and observation tasks before and after cycling or rest. Data were converted from NIRx exports to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -17,10 +17,7 @@
       "term": "mirror neuron system"
     },
     {
-      "term": "Exercise",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D015444"
+      "term": "acute exercise"
     },
     {
       "term": "cardiovascular fitness"
@@ -29,7 +26,12 @@
       "term": "action observation"
     },
     {
-      "term": "SNIRF"
+      "term": "action execution"
+    },
+    {
+      "term": "Exercise",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D015444"
     }
   ],
   "related_identifiers": [
@@ -83,5 +85,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "0d4337793d7742e0f1851824d1ffda8fcda874ea68478adac8fcbd8aba941dd3"
+  "source_hash": "633b47fbf788d41fc690b20add7aab090236d88a6ea271545b3b8c07568422cc"
 }
