@@ -41,7 +41,7 @@
  "layout_main_share": 1.0,
  "outlier_recordings": [
   {
-   "file": "sub-p029/nirs/sub-p029_task-unknown_nirs.snirf",
+   "file": "sub-p029/nirs/sub-p029_task-tablesetting_nirs.snirf",
    "subject": "p029",
    "why": [
     "signal SD outlier (z=6.33)"

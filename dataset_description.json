@@ -14,14 +14,14 @@
     {
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
       "Version": "73d18a11e3",
-      "CodeURL": "https://github.com/nemarDatasets/nm000753/tree/main/code",
-      "Description": "Conversion of the public release to BIDS-NIRS"
+      "Description": "NIRx to BIDS-NIRS conversion. The bundled scripts have since been edited for privacy and portability."
     }
   ],
   "SourceDatasets": [
     {
       "URL": "https://doi.org/10.17632/s8tp7d75dw.1",
-      "Version": "1"
+      "Version": "1",
+      "DOI": "10.17632/s8tp7d75dw.1"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.3389/fpsyg.2020.00312).",
@@ -32,5 +32,5 @@
     "National Social Science Foundation of China (Grant No. 18BTY055)",
     "Philosophy and Social Science Program of Guangdong (Grant No. GD17CTY04)"
   ],
-  "Version": "1.0.14"
+  "Version": "1.0.15"
 }

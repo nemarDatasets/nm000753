@@ -1,8 +1,8 @@
 {
- "nm": "nm000753",
+ "nm": "this-dataset",
  "written_utc": "2026-11-08T16:53:28Z",
  "matched_against": {
-  "repo": "nemarDatasets/nm000753",
+  "repo": "nemarDatasets/this-dataset",
   "branch": "main",
   "sha": "59b448f52bb56771999766a388a6661d6f18d803",
   "commit_date": "2026-11-05T17:49:36+00:00",
@@ -16,13 +16,13 @@
   "title": "Effect of Acute Moderate-Intensity Exercise on the Mirror Neuron System: Role of Cardiovascular Fitness Level",
   "source_kind": "deposit sourcedata/paper copy (PDF)",
   "source_url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2020.00312/pdf",
-  "indexed_text": "text/nm000753__0.txt",
+  "indexed_text": "text/this-dataset__0.txt",
   "kind": "paper",
   "first_author": "Zebo XU",
   "year": 2020,
   "licence_of_this_copy": "CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.",
-  "plain_text": "text/nm000753.txt",
-  "meta": "text/nm000753.meta.json"
+  "plain_text": "text/this-dataset.txt",
+  "meta": "text/this-dataset.meta.json"
  },
  "association": {
   "verdict": "confirmed",
@@ -33,7 +33,7 @@
     "deposit": "ReferencesAndLinks https://doi.org/10.17632/s8tp7d75dw.1 (Mendeley record with the paper's title)",
     "quote": "openly available in Mendeley at http://dx.doi.org/10.17632/s8t",
     "location": "page 6",
-    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2020.00312/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2020.00312; page 6, paragraph 52 of text/nm000753__0.txt]"
+    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2020.00312/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2020.00312; page 6, paragraph 52 of text/this-dataset__0.txt]"
    },
    {
     "what": "N",
@@ -41,7 +41,7 @@
     "deposit": "66 sub-* labels = 66 recordings (66 of 67 converted), not people; no participant key in the release",
     "quote": "Thirty-six college-aged participants were recruited to this study",
     "location": "page 3",
-    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2020.00312/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2020.00312; page 3, paragraph 18 of text/nm000753__0.txt]"
+    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2020.00312/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2020.00312; page 3, paragraph 18 of text/this-dataset__0.txt]"
    },
    {
     "what": "task",
@@ -49,7 +49,7 @@
     "deposit": "TaskName unknown",
     "quote": "In the executive (EXEC) task of the experiment, the participants were instructed to place the table items orderly onto and round the placemat",
     "location": "page 3",
-    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2020.00312/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2020.00312; page 3, paragraph 28 of text/nm000753__0.txt]"
+    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2020.00312/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2020.00312; page 3, paragraph 28 of text/this-dataset__0.txt]"
    },
    {
     "what": "device",
@@ -57,7 +57,7 @@
     "deposit": "NIRSport 8x8; 7 sources, 8 detectors in the probe; 14 pairs; 7.8125 Hz; 760/850",
     "quote": "fNIRS data were acquired using the NIRSport system (NIRx Medical Technologies, LLC",
     "location": "page 4",
-    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2020.00312/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2020.00312; page 4, paragraph 34 of text/nm000753__0.txt]"
+    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2020.00312/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2020.00312; page 4, paragraph 34 of text/this-dataset__0.txt]"
    },
    {
     "what": "authors",
@@ -77,13 +77,13 @@
    "fact": "device.make",
    "deposit": {
     "value": "NIRx Medizintechnik GmbH",
-    "file": "sub-p001/nirs/sub-p001_task-unknown_nirs.json (Manufacturer; 1 distinct value(s) over 66 sidecars)"
+    "file": "sub-p001/nirs/sub-p001_task-tablesetting_nirs.json (Manufacturer; 1 distinct value(s) over 66 sidecars)"
    },
    "paper": {
     "value": "NIRx",
     "quote": "fNIRS data were acquired using the NIRSport system (NIRx Medical Technologies, LLC",
     "location": "page 4",
-    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2020.00312/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2020.00312; page 4, paragraph 34 of text/nm000753__0.txt]"
+    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2020.00312/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2020.00312; page 4, paragraph 34 of text/this-dataset__0.txt]"
    },
    "verdict": "agree"
   },
@@ -91,13 +91,13 @@
    "fact": "device.model",
    "deposit": {
     "value": "NIRSport 8x8",
-    "file": "sub-p001/nirs/sub-p001_task-unknown_nirs.json (ManufacturersModelName; 1 distinct value(s) over 66 sidecars)"
+    "file": "sub-p001/nirs/sub-p001_task-tablesetting_nirs.json (ManufacturersModelName; 1 distinct value(s) over 66 sidecars)"
    },
    "paper": {
     "value": "NIRSport",
     "quote": "fNIRS data were acquired using the NIRSport system (NIRx Medical Technologies, LLC",
     "location": "page 4",
-    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2020.00312/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2020.00312; page 4, paragraph 34 of text/nm000753__0.txt]"
+    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2020.00312/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2020.00312; page 4, paragraph 34 of text/this-dataset__0.txt]"
    },
    "verdict": "agree"
   },
@@ -105,13 +105,13 @@
    "fact": "device.sampling_rate_hz",
    "deposit": {
     "value": 7.8125,
-    "file": "sub-p001/nirs/sub-p001_task-unknown_nirs.json (SamplingFrequency; 1 distinct value(s) over 66 sidecars)"
+    "file": "sub-p001/nirs/sub-p001_task-tablesetting_nirs.json (SamplingFrequency; 1 distinct value(s) over 66 sidecars)"
    },
    "paper": {
     "value": 7.81,
     "quote": "concentration data were collected at a sampling rate set at 7.81 Hz",
     "location": "page 5",
-    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2020.00312/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2020.00312; page 5, paragraph 38 of text/nm000753__0.txt]"
+    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2020.00312/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2020.00312; page 5, paragraph 38 of text/this-dataset__0.txt]"
    },
    "verdict": "agree"
   },
@@ -119,13 +119,13 @@
    "fact": "placement.n_sources",
    "deposit": {
     "value": 7,
-    "file": "sub-p001/nirs/sub-p001_task-unknown_nirs.json (NIRSSourceOptodeCount; 1 distinct value(s) over 66 sidecars)"
+    "file": "sub-p001/nirs/sub-p001_task-tablesetting_nirs.json (NIRSSourceOptodeCount; 1 distinct value(s) over 66 sidecars)"
    },
    "paper": {
     "value": 8,
     "quote": "The fNIRS system consisted of eight light sources and eight detectors which formed 14 channels covering most of the MNS region on the participant’s left hemisphere.",
     "location": "page 5",
-    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2020.00312/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2020.00312; page 5, paragraph 36 of text/nm000753__0.txt]"
+    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2020.00312/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2020.00312; page 5, paragraph 36 of text/this-dataset__0.txt]"
    },
    "verdict": "disagree"
   },
@@ -133,13 +133,13 @@
    "fact": "placement.n_detectors",
    "deposit": {
     "value": 8,
-    "file": "sub-p001/nirs/sub-p001_task-unknown_nirs.json (NIRSDetectorOptodeCount; 1 distinct value(s) over 66 sidecars)"
+    "file": "sub-p001/nirs/sub-p001_task-tablesetting_nirs.json (NIRSDetectorOptodeCount; 1 distinct value(s) over 66 sidecars)"
    },
    "paper": {
     "value": 8,
     "quote": "The fNIRS system consisted of eight light sources and eight detectors which formed 14 channels covering most of the MNS region on the participant’s left hemisphere.",
     "location": "page 5",
-    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2020.00312/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2020.00312; page 5, paragraph 36 of text/nm000753__0.txt]"
+    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2020.00312/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2020.00312; page 5, paragraph 36 of text/this-dataset__0.txt]"
    },
    "verdict": "agree"
   },
@@ -147,13 +147,13 @@
    "fact": "placement.n_channels",
    "deposit": {
     "value": 14,
-    "file": "sub-p001/nirs/sub-p001_task-unknown_channels.tsv and the other *_channels.tsv (distinct source-detector pairs per file)"
+    "file": "sub-p001/nirs/sub-p001_task-tablesetting_channels.tsv and the other *_channels.tsv (distinct source-detector pairs per file)"
    },
    "paper": {
     "value": 14,
     "quote": "The fNIRS system consisted of eight light sources and eight detectors which formed 14 channels covering most of the MNS region on the participant’s left hemisphere.",
     "location": "page 5",
-    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2020.00312/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2020.00312; page 5, paragraph 36 of text/nm000753__0.txt]"
+    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2020.00312/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2020.00312; page 5, paragraph 36 of text/this-dataset__0.txt]"
    },
    "verdict": "agree"
   },
@@ -167,7 +167,7 @@
     "value": "10-10",
     "quote": "(C) fNIRS optode placement according to the 10–10 International System.",
     "location": "page 4",
-    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2020.00312/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2020.00312; page 4, paragraph 34 of text/nm000753__0.txt]"
+    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2020.00312/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2020.00312; page 4, paragraph 34 of text/this-dataset__0.txt]"
    },
    "verdict": "fill"
   },
@@ -180,7 +180,7 @@
     ],
     "quote": "The cap position was centered at the Cz point",
     "location": "page 5",
-    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2020.00312/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2020.00312; page 5, paragraph 36 of text/nm000753__0.txt]"
+    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2020.00312/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2020.00312; page 5, paragraph 36 of text/this-dataset__0.txt]"
    },
    "verdict": "fill"
   },
@@ -191,7 +191,7 @@
     "value": "NIRS-EEG compatible cap; thin plastic straps between probes",
     "quote": "Probe-channel sets were installed with reference to the international 10/10 system into a NIRS-EEG compatible || The cap position was centered at the Cz point, and then thin plastic straps were inserted between probes",
     "location": "page 4 ; page 5",
-    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2020.00312/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2020.00312; page 4, paragraph 35 of text/nm000753__0.txt] ; https://www.frontiersin.org/articles/10.3389/fpsyg.2020.00312/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2020.00312; page 5, paragraph 36 of text/nm000753__0.txt]"
+    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2020.00312/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2020.00312; page 4, paragraph 35 of text/this-dataset__0.txt] ; https://www.frontiersin.org/articles/10.3389/fpsyg.2020.00312/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2020.00312; page 5, paragraph 36 of text/this-dataset__0.txt]"
    },
    "verdict": "fill"
   },
@@ -202,7 +202,7 @@
     "value": "<=30",
     "quote": "thin plastic straps were inserted between probes to ensure that the distance was less than 3 cm between each source and detector",
     "location": "page 5",
-    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2020.00312/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2020.00312; page 5, paragraph 36 of text/nm000753__0.txt]"
+    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2020.00312/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2020.00312; page 5, paragraph 36 of text/this-dataset__0.txt]"
    },
    "verdict": "fill"
   },
@@ -218,7 +218,7 @@
     ],
     "quote": "Channels 1, 2, and 3 consisted of IFG (BA44/45), channels 4, 5, 12, and 13 consisted of PMC (BA6), channels 6, 7, and 8 consisted of rostral IPL (BA40), and channels 9, 10, 11, and 14 consisted of SPL (BA7) || We placed channels only in the left hemisphere",
     "location": "page 5",
-    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2020.00312/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2020.00312; page 5, paragraph 36 of text/nm000753__0.txt]"
+    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2020.00312/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2020.00312; page 5, paragraph 36 of text/this-dataset__0.txt]"
    },
    "verdict": "fill",
    "note": "mirror neuron system, left hemisphere only"
@@ -233,7 +233,7 @@
     "value": 36,
     "quote": "Thirty-six college-aged participants were recruited to this study (mean age 20.6 ± 1.5 years",
     "location": "page 3",
-    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2020.00312/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2020.00312; page 3, paragraph 18 of text/nm000753__0.txt]"
+    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2020.00312/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2020.00312; page 3, paragraph 18 of text/this-dataset__0.txt]"
    },
    "verdict": "disagree",
    "note": "36 people, each recorded in several sessions; the deposit's 66 sub- labels are recordings"
@@ -245,7 +245,7 @@
     "value": 20.6,
     "quote": "Thirty-six college-aged participants were recruited to this study (mean age 20.6 ± 1.5 years",
     "location": "page 3",
-    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2020.00312/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2020.00312; page 3, paragraph 18 of text/nm000753__0.txt]"
+    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2020.00312/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2020.00312; page 3, paragraph 18 of text/this-dataset__0.txt]"
    },
    "verdict": "fill"
   },
@@ -256,7 +256,7 @@
     "value": 1.5,
     "quote": "Thirty-six college-aged participants were recruited to this study (mean age 20.6 ± 1.5 years",
     "location": "page 3",
-    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2020.00312/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2020.00312; page 3, paragraph 18 of text/nm000753__0.txt]"
+    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2020.00312/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2020.00312; page 3, paragraph 18 of text/this-dataset__0.txt]"
    },
    "verdict": "fill"
   },
@@ -267,7 +267,7 @@
     "value": "years",
     "quote": "Thirty-six college-aged participants were recruited to this study (mean age 20.6 ± 1.5 years",
     "location": "page 3",
-    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2020.00312/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2020.00312; page 3, paragraph 18 of text/nm000753__0.txt]"
+    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2020.00312/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2020.00312; page 3, paragraph 18 of text/this-dataset__0.txt]"
    },
    "verdict": "fill"
   },
@@ -278,7 +278,7 @@
     "value": "adults",
     "quote": "Thirty-six healthy college-aged participants completed a maximal graded exercise test (GXT)",
     "location": "page 1",
-    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2020.00312/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2020.00312; page 1, paragraph 2 of text/nm000753__0.txt]"
+    "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2020.00312/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2020.00312; page 1, paragraph 2 of text/this-dataset__0.txt]"
    },
    "verdict": "fill",
    "note": "healthy right-handed college students grouped by cardiovascular fitness"
@@ -289,14 +289,14 @@
    "value": "Ethics Committee of Guangzhou Sport University",
    "quote": "The protocol was approved by the Ethics Committee of Guangzhou Sport University.",
    "location": "page 3",
-   "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2020.00312/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2020.00312; page 3, paragraph 19 of text/nm000753__0.txt]"
+   "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2020.00312/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2020.00312; page 3, paragraph 19 of text/this-dataset__0.txt]"
   },
   "protocol_number": null,
   "consent": {
    "value": "written informed consent from all participants",
    "quote": "Written informed consent was obtained from all participants in accordance with the Declaration of Helsinki.",
    "location": "page 3",
-   "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2020.00312/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2020.00312; page 3, paragraph 19 of text/nm000753__0.txt]"
+   "source": "https://www.frontiersin.org/articles/10.3389/fpsyg.2020.00312/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fpsyg.2020.00312; page 3, paragraph 19 of text/this-dataset__0.txt]"
   }
  },
  "name_check": {

@@ -1,9 +1,9 @@
 # Review packet: mendeley_s8tp7d75dw
 
 - cid: mendeley:s8tp7d75dw | family: nirx | census format: nirx | device: NIRx | licence: CC-BY-4.0 | census hours 6.18 | census participants unknown
-- BIDS tree: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/mendeley_s8tp7d75dw/bids
-- converter snapshot: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/73d18a11e3/scripts/fnirs_bids (commit 73d18a11e3)
-- dataset config: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/73d18a11e3/scripts/fnirs_bids/configs/mendeley_s8tp7d75dw.json
+- BIDS tree: ./fnirs-bids-20261104/work/mendeley_s8tp7d75dw/bids
+- converter snapshot: ./fnirs-bids-20261104/code/73d18a11e3/scripts/fnirs_bids (commit 73d18a11e3)
+- dataset config: ./fnirs-bids-20261104/code/73d18a11e3/scripts/fnirs_bids/configs/mendeley_s8tp7d75dw.json
 
 ## Gate report
 ```json
@@ -59,11 +59,11 @@
 - errors: 1
   - rec 43: ValueError: the number of columns changed from 64 to 1 at row 2661; use `usecols` to select a subset and avoid this error
 - first and last recordings (of 67):
-  - {"bids": "sub-p001/nirs/sub-p001_task-unknown_nirs.snirf", "n_times_src": 2661, "n_times_out": 2661, "n_ch_src": 28, "data_exact": true, "time_equal": true, "events_src": 8, "events_tsv": 8, "events_from": "reader_stim", "fs": 7.8125, "duration_s": 340.608, "pos_dim": 0, "mne_ok": true, "notes": ["NIRx export: events from hdr; positions (probeInfo.mat) not converted"], "types": {"NIRSCWAMPLITUDE": 28}}
-  - {"bids": "sub-p002/nirs/sub-p002_task-unknown_nirs.snirf", "n_times_src": 2809, "n_times_out": 2809, "n_ch_src": 28, "data_exact": true, "time_equal": true, "events_src": 8, "events_tsv": 8, "events_from": "reader_stim", "fs": 7.8125, "duration_s": 359.552, "pos_dim": 0, "mne_ok": true, "notes": ["NIRx export: events from hdr; positions (probeInfo.mat) not converted"], "types": {"NIRSCWAMPLITUDE": 28}}
-  - {"bids": "sub-p003/nirs/sub-p003_task-unknown_nirs.snirf", "n_times_src": 2692, "n_times_out": 2692, "n_ch_src": 28, "data_exact": true, "time_equal": true, "events_src": 8, "events_tsv": 8, "events_from": "reader_stim", "fs": 7.8125, "duration_s": 344.576, "pos_dim": 0, "mne_ok": true, "notes": ["NIRx export: events from hdr; positions (probeInfo.mat) not converted"], "types": {"NIRSCWAMPLITUDE": 28}}
-  - {"bids": "sub-p066/nirs/sub-p066_task-unknown_nirs.snirf", "n_times_src": 2523, "n_times_out": 2523, "n_ch_src": 28, "data_exact": true, "time_equal": true, "events_src": 8, "events_tsv": 8, "events_from": "reader_stim", "fs": 7.8125, "duration_s": 322.944, "pos_dim": 0, "mne_ok": true, "notes": ["NIRx export: events from hdr; positions (probeInfo.mat) not converted"], "types": {"NIRSCWAMPLITUDE": 28}}
-  - {"bids": "sub-p067/nirs/sub-p067_task-unknown_nirs.snirf", "n_times_src": 2735, "n_times_out": 2735, "n_ch_src": 28, "data_exact": true, "time_equal": true, "events_src": 8, "events_tsv": 8, "events_from": "reader_stim", "fs": 7.8125, "duration_s": 350.08, "pos_dim": 0, "mne_ok": true, "notes": ["NIRx export: events from hdr; positions (probeInfo.mat) not converted"], "types": {"NIRSCWAMPLITUDE": 28}}
+  - {"bids": "sub-p001/nirs/sub-p001_task-tablesetting_nirs.snirf", "n_times_src": 2661, "n_times_out": 2661, "n_ch_src": 28, "data_exact": true, "time_equal": true, "events_src": 8, "events_tsv": 8, "events_from": "reader_stim", "fs": 7.8125, "duration_s": 340.608, "pos_dim": 0, "mne_ok": true, "notes": ["NIRx export: events from hdr; positions (probeInfo.mat) not converted"], "types": {"NIRSCWAMPLITUDE": 28}}
+  - {"bids": "sub-p002/nirs/sub-p002_task-tablesetting_nirs.snirf", "n_times_src": 2809, "n_times_out": 2809, "n_ch_src": 28, "data_exact": true, "time_equal": true, "events_src": 8, "events_tsv": 8, "events_from": "reader_stim", "fs": 7.8125, "duration_s": 359.552, "pos_dim": 0, "mne_ok": true, "notes": ["NIRx export: events from hdr; positions (probeInfo.mat) not converted"], "types": {"NIRSCWAMPLITUDE": 28}}
+  - {"bids": "sub-p003/nirs/sub-p003_task-tablesetting_nirs.snirf", "n_times_src": 2692, "n_times_out": 2692, "n_ch_src": 28, "data_exact": true, "time_equal": true, "events_src": 8, "events_tsv": 8, "events_from": "reader_stim", "fs": 7.8125, "duration_s": 344.576, "pos_dim": 0, "mne_ok": true, "notes": ["NIRx export: events from hdr; positions (probeInfo.mat) not converted"], "types": {"NIRSCWAMPLITUDE": 28}}
+  - {"bids": "sub-p066/nirs/sub-p066_task-tablesetting_nirs.snirf", "n_times_src": 2523, "n_times_out": 2523, "n_ch_src": 28, "data_exact": true, "time_equal": true, "events_src": 8, "events_tsv": 8, "events_from": "reader_stim", "fs": 7.8125, "duration_s": 322.944, "pos_dim": 0, "mne_ok": true, "notes": ["NIRx export: events from hdr; positions (probeInfo.mat) not converted"], "types": {"NIRSCWAMPLITUDE": 28}}
+  - {"bids": "sub-p067/nirs/sub-p067_task-tablesetting_nirs.snirf", "n_times_src": 2735, "n_times_out": 2735, "n_ch_src": 28, "data_exact": true, "time_equal": true, "events_src": 8, "events_tsv": 8, "events_from": "reader_stim", "fs": 7.8125, "duration_s": 350.08, "pos_dim": 0, "mne_ok": true, "notes": ["NIRx export: events from hdr; positions (probeInfo.mat) not converted"], "types": {"NIRSCWAMPLITUDE": 28}}
 - aggregates over recordings: {'data_exact': 66, 'time_equal': 66, 'mne_ok': 66, 'optodes_differ_from_first_run': 0, 'pos_dim_0': 66, 'events_from_reader_stim': 66, 'pos_dim_None': 1, 'events_from_None': 1}
 
 ## Tree (top level + first subject; tree total 402 files)
@@ -268,7 +268,7 @@ Effect of acute moderate-intensity exercise on the mirror neuron system: role of
 
 
 ```
-## sample sub-p001/nirs/sub-p001_task-unknown_nirs.json
+## sample sub-p001/nirs/sub-p001_task-tablesetting_nirs.json
 ```
 {
   "TaskName": "unknown",
@@ -283,7 +283,7 @@ Effect of acute moderate-intensity exercise on the mirror neuron system: role of
 }
 
 ```
-## sample sub-p001/nirs/sub-p001_task-unknown_channels.tsv
+## sample sub-p001/nirs/sub-p001_task-tablesetting_channels.tsv
 ```
 name	type	source	detector	wavelength_nominal	units	status
 S1_D1 760	NIRSCWAMPLITUDE	S1	D1	760.0	n/a	good
@@ -316,7 +316,7 @@ S7_D8 760	NIRSCWAMPLITUDE	S7	D8	760.0	n/a	good
 S7_D8 850	NIRSCWAMPLITUDE	S7	D8	850.0	n/a	good
 
 ```
-## sample sub-p001/nirs/sub-p001_task-unknown_events.tsv
+## sample sub-p001/nirs/sub-p001_task-tablesetting_events.tsv
 ```
 onset	duration	trial_type	value
 52.352	n/a	1	1.0

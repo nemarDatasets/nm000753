@@ -5,7 +5,7 @@
   "C": {
    "base": "3f6a201c1946f564bf056f363dc947e51a88a970",
    "json_sha256": "50f841b6271f912336fcc653eb875a3703db72e3075778fd62206f80d3c23dd3",
-   "path": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/audit317/wave_c_1111/levels/nm000753.json",
+   "path": "./fnirs-bids-20261104/audit317/wave_c_1111/levels/this-dataset.json",
    "ready_sha256": "2fc847ef6ac3650b8117b4b91ed532b7734b129710c94894f237d6f230a01a4e"
   }
  },
@@ -24,19 +24,19 @@
      "code": "*",
      "finding": "event_codes status not_stated; mapped 0; papers: 10.3389/fpsyg.2020.00312 (deposit_txt); 10.17632/s8tp7d75dw.1 (deposit_txt)",
      "quote": "",
-     "source": "audit317/paper_montage_1111/evidence/nm000753.json (paper round, miner E2)"
+     "source": "audit317/paper_montage_1111/evidence/this-dataset.json (paper round, miner E2)"
     }
    ],
    "existing_differs": 0,
    "files_changed": [
-    "task-unknown_events.json"
+    "task-tablesetting_events.json"
    ],
    "n_levels": 1,
    "payload_base": "3f6a201c1946f564bf056f363dc947e51a88a970",
    "per_file": [
     {
      "codes_added": 1,
-     "file": "task-unknown_events.json",
+     "file": "task-tablesetting_events.json",
      "how": "Levels added"
     }
    ],

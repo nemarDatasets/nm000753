@@ -1,0 +1,19 @@
+{
+  "onset": {
+    "Description": "Onset of the event relative to the first sample of the SNIRF time vector (SNIRF stim onsets minus time[0])",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Duration of the event; n/a when the source marks onsets only",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Trigger code from the NIRx header marker table.",
+    "Levels": {
+      "1": "Marker with no documented condition assignment."
+    }
+  },
+  "value": {
+    "Description": "Stimulus amplitude / marker value as stored in the source file"
+  }
+}

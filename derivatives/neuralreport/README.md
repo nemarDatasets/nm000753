@@ -6,7 +6,7 @@ Automated signal quality and feasibility summary for `Effect of acute moderate-i
 - **Modality**: FNIRS
 - **Tier**: light
 - **NeuralReport Mode**: route_study+validate_study(fnirs)
-- **Subjects Analyzed**: 66
+- **Recording labels analyzed**: 66
 - **Recordings Loaded**: 66 / 66
 - **Total Recording Duration**: 6.0857 hours
 - **Sampling Frequencies (Hz)**: 7.8125

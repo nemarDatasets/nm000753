@@ -1,7 +1,7 @@
 {
  "id": "mendeley_s8tp7d75dw",
  "qc_version": "qc-1",
- "tree": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/mendeley_s8tp7d75dw/bids",
+ "tree": "./fnirs-bids-20261104/work/mendeley_s8tp7d75dw/bids",
  "n_recordings": 66,
  "n_read": 66,
  "read_errors": [],

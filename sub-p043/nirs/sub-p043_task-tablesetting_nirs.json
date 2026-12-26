@@ -1,0 +1,14 @@
+{
+  "TaskName": "tablesetting",
+  "SamplingFrequency": 7.8125,
+  "NIRSChannelCount": 28,
+  "NIRSSourceOptodeCount": 7,
+  "NIRSDetectorOptodeCount": 8,
+  "RecordingDuration": 326.656,
+  "RecordingType": "continuous",
+  "Manufacturer": "NIRx Medizintechnik GmbH",
+  "ManufacturersModelName": "NIRSport 8x8",
+  "NIRSPlacementScheme": "montage according to the 10-10 system, with reference to Cz, over left inferior frontal gyrus (BA44/45), left premotor cortex (BA6), left rostral inferior parietal lobule (BA40) (see README)",
+  "SNIRFContainerNotes": "Unknown positions are represented by NaN. Separate probe files were not used for coordinates.",
+  "TaskDescription": "Table-setting protocol with action execution and observation. Individual blocks and exercise or rest conditions are unresolved."
+}
