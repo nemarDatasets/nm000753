@@ -3,9 +3,10 @@
   "measurements": [
     {
       "measurement": "device.make",
-      "paper": "NIRx",
+      "paper": "NIRx Medical Technologies, LLC",
       "source_page": "page 4",
-      "converted": "NIRx Medizintechnik GmbH"
+      "converted": "NIRx Medizintechnik GmbH",
+      "sidecar": "NIRx Medical Technologies, LLC"
     },
     {
       "measurement": "device.model",

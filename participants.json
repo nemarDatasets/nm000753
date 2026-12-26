@@ -1,5 +1,5 @@
 {
   "participant_id": {
-    "Description": "Recording-level BIDS label. The release provides no reliable key linking repeated recordings to the 36 study participants. Do not treat rows as independent individuals."
+    "Description": "Recording label for one SNIRF file. The source uses a constant subject field across exports. Multiple labels may refer to the same person, so these rows cannot establish independent participants or identify paired sessions."
   }
 }
