@@ -3,6 +3,7 @@
   - Grouped 66 recordings under 32 provisional labels and documented the unresolved repeat and the 36-person study.
   - Added exercise, control, phase and action labels. Corrected 104 onsets in 13 SNIRF files and their event tables.
   - Updated quality reports and the participant dictionary.
+  - Documented the missing values in 19 recordings in the README. No recording, channel or event file changed.
 
 1.0.17	2026-12-26
   - Documented the constant subject fields and limitations on pairing repeated sessions.

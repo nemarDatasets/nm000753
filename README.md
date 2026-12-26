@@ -39,6 +39,8 @@ The article names NIRx Medical Technologies, LLC and describes a NIRSport system
 
 The conversion used the NIRx channel mask and retained the original sampling without filtering or resampling. The SNIRF files use NaN for unavailable positions and the optode tables use n/a. The paper places the cap center at Cz and describes coverage of the left inferior frontal gyrus, premotor cortex, rostral inferior parietal lobule and superior parietal lobule. The conversion did not import coordinates from separate probe files.
 
+In 19 of the 66 recordings, some amplitude values are missing and stored as NaN: 39,076 of 4,792,480 values (0.8%). Twelve channels in six recordings are entirely missing and marked `bad` in the channel tables. In `sub-029_ses-ctrl_task-tablesetting_acq-postobs`, the two channels of pair S3_D3 are 99.8% missing. It is not known whether the gaps were already in the source files. Handle missing values before filtering.
+
 ## Quality report
 
 The [quality summary](derivatives/neuralreport/summary.json) and [NeuralReport](derivatives/neuralreport/report.html) describe recording quality. The detailed light-tier analysis samples the first three groups. The full inventory spans 6.0857 hours. Counts of subjects refer to provisional groups.
