@@ -14,6 +14,10 @@ The release contains 67 NIRx exports. One export has NUL padding after 2,660 com
 
 The study involved repeated sessions. The source headers use the same subject field throughout and the release provides no reliable participant key. Each row of participants.tsv corresponds to one recording. The number of distinct people represented in these files is unresolved. Analyses that assume independent participants or paired sessions require further information from the authors.
 
+## File layout
+
+Each `sub-*/nirs/` directory contains one SNIRF recording, its acquisition JSON, channel and event tables, an optode table and a coordinate system JSON. The root event dictionary defines the trigger column. The [instrument notes](code/acquisition/README.md) explain how to count measurement pairs.
+
 ## Task and events
 
 The label `tablesetting` denotes the paper's table-setting protocol, which included executing and observing actions before and after cycling or rest. The files do not identify these conditions reliably. The 528 events retain trigger code 1, with eight markers per recording and unspecified durations.

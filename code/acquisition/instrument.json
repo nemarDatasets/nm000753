@@ -1,0 +1,41 @@
+{
+  "article": "https://doi.org/10.3389/fpsyg.2020.00312",
+  "measurements": [
+    {
+      "measurement": "device.make",
+      "paper": "NIRx",
+      "source_page": "page 4",
+      "converted": "NIRx Medizintechnik GmbH"
+    },
+    {
+      "measurement": "device.model",
+      "paper": "NIRSport",
+      "source_page": "page 4",
+      "converted": "NIRSport 8x8"
+    },
+    {
+      "measurement": "device.sampling_rate_hz",
+      "paper": 7.81,
+      "source_page": "page 5",
+      "converted": 7.8125
+    },
+    {
+      "measurement": "placement.n_sources",
+      "paper": 8,
+      "source_page": "page 5",
+      "converted": 7
+    },
+    {
+      "measurement": "placement.n_detectors",
+      "paper": 8,
+      "source_page": "page 5",
+      "converted": 8
+    },
+    {
+      "measurement": "placement.n_channels",
+      "paper": 14,
+      "source_page": "page 5",
+      "converted": 14
+    }
+  ]
+}

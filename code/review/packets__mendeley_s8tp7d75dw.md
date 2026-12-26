@@ -1,7 +1,7 @@
 # Review packet: mendeley_s8tp7d75dw
 
 - cid: mendeley:s8tp7d75dw | family: nirx | census format: nirx | device: NIRx | licence: CC-BY-4.0 | census hours 6.18 | census participants unknown
-- BIDS tree: ./fnirs-bids-20261104/work/mendeley_s8tp7d75dw/bids
+- BIDS tree: repository root
 - converter snapshot: ./fnirs-bids-20261104/code/73d18a11e3/scripts/fnirs_bids (commit 73d18a11e3)
 - dataset config: ./fnirs-bids-20261104/code/73d18a11e3/scripts/fnirs_bids/configs/mendeley_s8tp7d75dw.json
 

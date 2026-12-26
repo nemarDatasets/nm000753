@@ -2,4 +2,4 @@
 
 The conversion scripts derive from snapshot 73d18a11e3. Local paths and personal contact details have been removed or replaced with relative paths. Pipeline scripts are archival examples and require the original environment and external inputs.
 
-The original NIRx files are available through the source DOI in the dataset README. The conversion inputs here are incomplete. Review, paper comparison and QC files describe earlier checks, including the prior task designation and inventory. Recording paths in these records use the current task label. Counts of subjects in generated reports refer to recording labels.
+The original NIRx files are available through the source DOI in the dataset README. The conversion inputs here are incomplete. Review and QC files describe earlier checks, including the prior task designation and inventory. Recording paths in these records use the current task label. Counts of subjects in generated reports refer to recording labels.
