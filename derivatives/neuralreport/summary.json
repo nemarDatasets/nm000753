@@ -1,14 +1,14 @@
 {
   "qc_passed": true,
-  "generated_at": "2026-12-26T14:34:31+00:00",
+  "generated_at": "2026-12-26T15:26:09+00:00",
   "dataset_id": "s8tp7d75dw.1",
-  "dataset_title": "Effect of acute moderate-intensity exercise on the mirror neuron system: role of cardiovascular ﬁtness",
+  "dataset_title": "Effect of acute moderate-intensity exercise on the mirror neuron system: role of cardiovascular \ufb01tness",
   "modality": "fnirs",
   "wrapper_class": "BidsFnirs",
   "tier": "light",
   "neuralreport_mode": "route_study+validate_study(fnirs)",
   "route_note": "",
-  "n_subjects": 66,
+  "n_subjects": 32,
   "n_recordings": 66,
   "n_recordings_discovered": 66,
   "recording_hours": 6.085689,
@@ -38,7 +38,7 @@
     ],
     "modality": "fnirs",
     "dataset": {
-      "n_events": 27,
+      "n_events": 63,
       "event_types": [
         "Fnirs",
         "Stimulus"
@@ -206,7 +206,7 @@
       "study": "BidsFnirs",
       "task": "Other",
       "device": "fNIRS",
-      "report": "bidsfnirs/bidsfnirs_light_20261226T143417Z_validation.html",
+      "report": "bidsfnirs/bidsfnirs_light_20261226T152555Z_validation.html",
       "snapshot_key": "bidsfnirs_light",
       "figures": {},
       "primary": null,
@@ -224,36 +224,36 @@
       ],
       "branches": [],
       "owned": {},
-      "cache_root": "d10db8837216870e",
+      "cache_root": "ee5b191a23fb7a83",
       "complete": true
     },
-    "generated_at": "2026-12-26T14:34:17+00:00",
-    "invocation_id": "32975ce6fccb41a68ef7fdf4ac08eaf3",
+    "generated_at": "2026-12-26T15:25:55+00:00",
+    "invocation_id": "f640ed18bff84a928586c70c3e2baf16",
     "effective_query": "subject_index < 3",
     "projection": null,
     "timings": {
       "schema": 0,
       "extractors": {},
       "sections": {
-        "verdict": 0.0003701448440551758,
-        "overview": 0.0011036545038223267,
-        "data_volume": 0.002541765570640564,
-        "study_overview": 0.8915036469697952,
-        "sensor3d": 0.0003733783960342407,
-        "events": 0.016451463103294373,
-        "evoked": 1.1771917343139648e-05,
-        "decoding": 4.976987838745117e-06,
-        "drop_grid": 8.493661880493164e-06,
-        "encoding": 5.930662155151367e-06,
-        "connectivity": 7.3909759521484375e-06,
-        "config": 0.018883004784584045,
-        "runtime": 0.00040090084075927734
+        "verdict": 0.0003519207239151001,
+        "overview": 0.000955626368522644,
+        "data_volume": 0.0035832226276397705,
+        "study_overview": 1.5365449786186218,
+        "sensor3d": 0.0004749000072479248,
+        "events": 0.021112963557243347,
+        "evoked": 8.106231689453125e-06,
+        "decoding": 3.4421682357788086e-06,
+        "drop_grid": 6.273388862609863e-06,
+        "encoding": 4.202127456665039e-06,
+        "connectivity": 4.902482032775879e-06,
+        "config": 0.01245725154876709,
+        "runtime": 0.00032329559326171875
       },
       "subject_compute": {},
       "extractor_prepare": {},
       "cluster": "auto",
       "mode": "cached",
-      "recorded_at": "2026-12-26T14:34:17+00:00",
+      "recorded_at": "2026-12-26T15:25:55+00:00",
       "context": {
         "study": "BidsFnirs",
         "task": null,
@@ -261,19 +261,19 @@
         "cluster": "auto",
         "analysis": "fc8fb4dca69ab045637754c48f7991ed0c531f1d47f40843681b5c92c72b42e8"
       },
-      "total_s": 1.9240593165159225,
-      "accounted_s": 1.5333745777606964,
-      "overhead_s": 0.39068473875522614,
+      "total_s": 3.7398830354213715,
+      "accounted_s": 2.8096685111522675,
+      "overhead_s": 0.930214524269104,
       "phases": {
-        "events loading (Study.run)": 0.448476105928421,
-        "events url map": 0.04330424964427948,
-        "figures build": 0.003993287682533264,
-        "verdict": 0.0006046891212463379,
-        "report + figures": 1.0369962453842163
+        "events loading (Study.run)": 0.6062967032194138,
+        "events url map": 0.5330272018909454,
+        "figures build": 0.003796696662902832,
+        "verdict": 0.00052681565284729,
+        "report + figures": 1.6660210937261581
       },
       "steps": {}
     },
-    "single_file_report": "bidsfnirs/bidsfnirs_light_20261226T143417Z_validation.single.html"
+    "single_file_report": "bidsfnirs/bidsfnirs_light_20261226T152555Z_validation.single.html"
   },
   "failures": []
 }

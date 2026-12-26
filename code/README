@@ -1,5 +1,3 @@
 # Conversion and quality records
 
-The conversion scripts derive from snapshot 73d18a11e3. Local paths and personal contact details have been removed or replaced with relative paths. Pipeline scripts are archival examples and require the original environment and external inputs.
-
-The original NIRx files are available through the source DOI in the dataset README. The conversion inputs here are incomplete. Review and QC files describe earlier checks, including the prior task designation and inventory. Recording paths in these records use the current task label. Counts of subjects in generated reports refer to recording labels.
+The conversion scripts derive from snapshot 73d18a11e3 and require external inputs. The review and track2 directories preserve historical checks of the original flat collection. Their counts, labels, timing notes and file references describe that earlier conversion. Use the root README for the corrected folder-based grouping and event timing. To reproduce the signals, read each wavelength pair with its own header from the original Mendeley directory. Combining files by basename across directories can mix recordings.

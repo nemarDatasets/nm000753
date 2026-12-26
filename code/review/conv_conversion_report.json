@@ -9,7 +9,7 @@
   "n_selected": 67,
   "recordings": [
     {
-      "bids": "sub-p001/nirs/sub-p001_task-tablesetting_nirs.snirf",
+      "bids": "sub-001/ses-exp/nirs/sub-001_ses-exp_task-tablesetting_acq-postexe_nirs.snirf",
       "format": "nirx",
       "n_times_src": 2661,
       "n_times_out": 2661,
@@ -51,7 +51,7 @@
       }
     },
     {
-      "bids": "sub-p002/nirs/sub-p002_task-tablesetting_nirs.snirf",
+      "bids": "sub-001/ses-exp/nirs/sub-001_ses-exp_task-tablesetting_acq-postobs_nirs.snirf",
       "format": "nirx",
       "n_times_src": 2809,
       "n_times_out": 2809,
@@ -93,7 +93,7 @@
       }
     },
     {
-      "bids": "sub-p003/nirs/sub-p003_task-tablesetting_nirs.snirf",
+      "bids": "sub-001/ses-ctrl/nirs/sub-001_ses-ctrl_task-tablesetting_acq-postobs_nirs.snirf",
       "format": "nirx",
       "n_times_src": 2692,
       "n_times_out": 2692,
@@ -135,7 +135,7 @@
       }
     },
     {
-      "bids": "sub-p004/nirs/sub-p004_task-tablesetting_nirs.snirf",
+      "bids": "sub-001/ses-ctrl/nirs/sub-001_ses-ctrl_task-tablesetting_acq-preexe_nirs.snirf",
       "format": "nirx",
       "n_times_src": 2674,
       "n_times_out": 2674,
@@ -177,7 +177,7 @@
       }
     },
     {
-      "bids": "sub-p005/nirs/sub-p005_task-tablesetting_nirs.snirf",
+      "bids": "sub-002/ses-ctrl/nirs/sub-002_ses-ctrl_task-tablesetting_acq-postobs_nirs.snirf",
       "format": "nirx",
       "n_times_src": 3028,
       "n_times_out": 3028,
@@ -219,7 +219,7 @@
       }
     },
     {
-      "bids": "sub-p006/nirs/sub-p006_task-tablesetting_nirs.snirf",
+      "bids": "sub-003/ses-exp/nirs/sub-003_ses-exp_task-tablesetting_acq-postobs_nirs.snirf",
       "format": "nirx",
       "n_times_src": 2582,
       "n_times_out": 2582,
@@ -261,7 +261,7 @@
       }
     },
     {
-      "bids": "sub-p007/nirs/sub-p007_task-tablesetting_nirs.snirf",
+      "bids": "sub-004/ses-ctrl/nirs/sub-004_ses-ctrl_task-tablesetting_acq-postobs_nirs.snirf",
       "format": "nirx",
       "n_times_src": 2609,
       "n_times_out": 2609,
@@ -303,7 +303,7 @@
       }
     },
     {
-      "bids": "sub-p008/nirs/sub-p008_task-tablesetting_nirs.snirf",
+      "bids": "sub-003/ses-ctrl/nirs/sub-003_ses-ctrl_task-tablesetting_acq-postexe_nirs.snirf",
       "format": "nirx",
       "n_times_src": 2935,
       "n_times_out": 2935,
@@ -345,7 +345,7 @@
       }
     },
     {
-      "bids": "sub-p009/nirs/sub-p009_task-tablesetting_nirs.snirf",
+      "bids": "sub-005/ses-ctrl/nirs/sub-005_ses-ctrl_task-tablesetting_acq-postobs_nirs.snirf",
       "format": "nirx",
       "n_times_src": 2755,
       "n_times_out": 2755,
@@ -387,7 +387,7 @@
       }
     },
     {
-      "bids": "sub-p010/nirs/sub-p010_task-tablesetting_nirs.snirf",
+      "bids": "sub-006/ses-ctrl/nirs/sub-006_ses-ctrl_task-tablesetting_acq-postobs_nirs.snirf",
       "format": "nirx",
       "n_times_src": 2546,
       "n_times_out": 2546,
@@ -429,7 +429,7 @@
       }
     },
     {
-      "bids": "sub-p011/nirs/sub-p011_task-tablesetting_nirs.snirf",
+      "bids": "sub-007/ses-ctrl/nirs/sub-007_ses-ctrl_task-tablesetting_acq-preobs_nirs.snirf",
       "format": "nirx",
       "n_times_src": 2652,
       "n_times_out": 2652,
@@ -471,7 +471,7 @@
       }
     },
     {
-      "bids": "sub-p012/nirs/sub-p012_task-tablesetting_nirs.snirf",
+      "bids": "sub-008/ses-exp/nirs/sub-008_ses-exp_task-tablesetting_acq-postobs_nirs.snirf",
       "format": "nirx",
       "n_times_src": 2560,
       "n_times_out": 2560,
@@ -513,7 +513,7 @@
       }
     },
     {
-      "bids": "sub-p013/nirs/sub-p013_task-tablesetting_nirs.snirf",
+      "bids": "sub-009/ses-exp/nirs/sub-009_ses-exp_task-tablesetting_acq-postobs_nirs.snirf",
       "format": "nirx",
       "n_times_src": 2584,
       "n_times_out": 2584,
@@ -555,7 +555,7 @@
       }
     },
     {
-      "bids": "sub-p014/nirs/sub-p014_task-tablesetting_nirs.snirf",
+      "bids": "sub-008/ses-ctrl/nirs/sub-008_ses-ctrl_task-tablesetting_acq-postobs_nirs.snirf",
       "format": "nirx",
       "n_times_src": 2527,
       "n_times_out": 2527,
@@ -597,7 +597,7 @@
       }
     },
     {
-      "bids": "sub-p015/nirs/sub-p015_task-tablesetting_nirs.snirf",
+      "bids": "sub-010/ses-ctrl/nirs/sub-010_ses-ctrl_task-tablesetting_acq-postobs_nirs.snirf",
       "format": "nirx",
       "n_times_src": 2533,
       "n_times_out": 2533,
@@ -639,7 +639,7 @@
       }
     },
     {
-      "bids": "sub-p016/nirs/sub-p016_task-tablesetting_nirs.snirf",
+      "bids": "sub-009/ses-ctrl/nirs/sub-009_ses-ctrl_task-tablesetting_acq-postexe_nirs.snirf",
       "format": "nirx",
       "n_times_src": 2467,
       "n_times_out": 2467,
@@ -681,7 +681,7 @@
       }
     },
     {
-      "bids": "sub-p017/nirs/sub-p017_task-tablesetting_nirs.snirf",
+      "bids": "sub-011/ses-exp/nirs/sub-011_ses-exp_task-tablesetting_acq-postobs_nirs.snirf",
       "format": "nirx",
       "n_times_src": 2587,
       "n_times_out": 2587,
@@ -723,7 +723,7 @@
       }
     },
     {
-      "bids": "sub-p018/nirs/sub-p018_task-tablesetting_nirs.snirf",
+      "bids": "sub-012/ses-ctrl/nirs/sub-012_ses-ctrl_task-tablesetting_acq-postobs_nirs.snirf",
       "format": "nirx",
       "n_times_src": 2536,
       "n_times_out": 2536,
@@ -765,7 +765,7 @@
       }
     },
     {
-      "bids": "sub-p019/nirs/sub-p019_task-tablesetting_nirs.snirf",
+      "bids": "sub-013/ses-ctrl/nirs/sub-013_ses-ctrl_task-tablesetting_acq-postobs_nirs.snirf",
       "format": "nirx",
       "n_times_src": 2444,
       "n_times_out": 2444,
@@ -807,7 +807,7 @@
       }
     },
     {
-      "bids": "sub-p020/nirs/sub-p020_task-tablesetting_nirs.snirf",
+      "bids": "sub-014/ses-exp/nirs/sub-014_ses-exp_task-tablesetting_acq-postobs_nirs.snirf",
       "format": "nirx",
       "n_times_src": 2465,
       "n_times_out": 2465,
@@ -849,7 +849,7 @@
       }
     },
     {
-      "bids": "sub-p021/nirs/sub-p021_task-tablesetting_nirs.snirf",
+      "bids": "sub-015/ses-ctrl/nirs/sub-015_ses-ctrl_task-tablesetting_acq-postobs_nirs.snirf",
       "format": "nirx",
       "n_times_src": 2579,
       "n_times_out": 2579,
@@ -891,7 +891,7 @@
       }
     },
     {
-      "bids": "sub-p022/nirs/sub-p022_task-tablesetting_nirs.snirf",
+      "bids": "sub-015/ses-ctrl/nirs/sub-015_ses-ctrl_task-tablesetting_acq-preobs_nirs.snirf",
       "format": "nirx",
       "n_times_src": 2448,
       "n_times_out": 2448,
@@ -933,7 +933,7 @@
       }
     },
     {
-      "bids": "sub-p023/nirs/sub-p023_task-tablesetting_nirs.snirf",
+      "bids": "sub-013/ses-exp/nirs/sub-013_ses-exp_task-tablesetting_acq-postobs_nirs.snirf",
       "format": "nirx",
       "n_times_src": 2535,
       "n_times_out": 2535,
@@ -975,7 +975,7 @@
       }
     },
     {
-      "bids": "sub-p024/nirs/sub-p024_task-tablesetting_nirs.snirf",
+      "bids": "sub-012/ses-exp/nirs/sub-012_ses-exp_task-tablesetting_acq-postobs_nirs.snirf",
       "format": "nirx",
       "n_times_src": 2430,
       "n_times_out": 2430,
@@ -1017,7 +1017,7 @@
       }
     },
     {
-      "bids": "sub-p025/nirs/sub-p025_task-tablesetting_nirs.snirf",
+      "bids": "sub-016/ses-exp/nirs/sub-016_ses-exp_task-tablesetting_acq-postexe_nirs.snirf",
       "format": "nirx",
       "n_times_src": 2452,
       "n_times_out": 2452,
@@ -1059,7 +1059,7 @@
       }
     },
     {
-      "bids": "sub-p026/nirs/sub-p026_task-tablesetting_nirs.snirf",
+      "bids": "sub-017/ses-ctrl/nirs/sub-017_ses-ctrl_task-tablesetting_acq-postobs_nirs.snirf",
       "format": "nirx",
       "n_times_src": 2499,
       "n_times_out": 2499,
@@ -1101,7 +1101,7 @@
       }
     },
     {
-      "bids": "sub-p027/nirs/sub-p027_task-tablesetting_nirs.snirf",
+      "bids": "sub-014/ses-ctrl/nirs/sub-014_ses-ctrl_task-tablesetting_acq-postobs_nirs.snirf",
       "format": "nirx",
       "n_times_src": 2492,
       "n_times_out": 2492,
@@ -1143,7 +1143,7 @@
       }
     },
     {
-      "bids": "sub-p028/nirs/sub-p028_task-tablesetting_nirs.snirf",
+      "bids": "sub-018/ses-exp/nirs/sub-018_ses-exp_task-tablesetting_acq-postexe_nirs.snirf",
       "format": "nirx",
       "n_times_src": 2467,
       "n_times_out": 2467,
@@ -1185,7 +1185,7 @@
       }
     },
     {
-      "bids": "sub-p029/nirs/sub-p029_task-tablesetting_nirs.snirf",
+      "bids": "sub-011/ses-ctrl/nirs/sub-011_ses-ctrl_task-tablesetting_acq-postobs_nirs.snirf",
       "format": "nirx",
       "n_times_src": 3319,
       "n_times_out": 3319,
@@ -1227,7 +1227,7 @@
       }
     },
     {
-      "bids": "sub-p030/nirs/sub-p030_task-tablesetting_nirs.snirf",
+      "bids": "sub-019/ses-exp/nirs/sub-019_ses-exp_task-tablesetting_acq-postexe_nirs.snirf",
       "format": "nirx",
       "n_times_src": 2550,
       "n_times_out": 2550,
@@ -1269,7 +1269,7 @@
       }
     },
     {
-      "bids": "sub-p031/nirs/sub-p031_task-tablesetting_nirs.snirf",
+      "bids": "sub-019/ses-exp/nirs/sub-019_ses-exp_task-tablesetting_acq-postobs_nirs.snirf",
       "format": "nirx",
       "n_times_src": 2434,
       "n_times_out": 2434,
@@ -1311,7 +1311,7 @@
       }
     },
     {
-      "bids": "sub-p032/nirs/sub-p032_task-tablesetting_nirs.snirf",
+      "bids": "sub-020/ses-exp/nirs/sub-020_ses-exp_task-tablesetting_acq-postexe_nirs.snirf",
       "format": "nirx",
       "n_times_src": 2808,
       "n_times_out": 2808,
@@ -1353,7 +1353,7 @@
       }
     },
     {
-      "bids": "sub-p033/nirs/sub-p033_task-tablesetting_nirs.snirf",
+      "bids": "sub-020/ses-exp/nirs/sub-020_ses-exp_task-tablesetting_acq-postobs_nirs.snirf",
       "format": "nirx",
       "n_times_src": 2470,
       "n_times_out": 2470,
@@ -1395,7 +1395,7 @@
       }
     },
     {
-      "bids": "sub-p034/nirs/sub-p034_task-tablesetting_nirs.snirf",
+      "bids": "sub-020/ses-ctrl/nirs/sub-020_ses-ctrl_task-tablesetting_acq-postobs_nirs.snirf",
       "format": "nirx",
       "n_times_src": 2594,
       "n_times_out": 2594,
@@ -1437,7 +1437,7 @@
       }
     },
     {
-      "bids": "sub-p035/nirs/sub-p035_task-tablesetting_nirs.snirf",
+      "bids": "sub-021/ses-ctrl/nirs/sub-021_ses-ctrl_task-tablesetting_acq-postobs_nirs.snirf",
       "format": "nirx",
       "n_times_src": 2537,
       "n_times_out": 2537,
@@ -1479,7 +1479,7 @@
       }
     },
     {
-      "bids": "sub-p036/nirs/sub-p036_task-tablesetting_nirs.snirf",
+      "bids": "sub-021/ses-ctrl/nirs/sub-021_ses-ctrl_task-tablesetting_acq-preobs_nirs.snirf",
       "format": "nirx",
       "n_times_src": 3485,
       "n_times_out": 3485,
@@ -1521,7 +1521,7 @@
       }
     },
     {
-      "bids": "sub-p037/nirs/sub-p037_task-tablesetting_nirs.snirf",
+      "bids": "sub-021/ses-ctrl/nirs/sub-021_ses-ctrl_task-tablesetting_acq-postexe_nirs.snirf",
       "format": "nirx",
       "n_times_src": 2562,
       "n_times_out": 2562,
@@ -1563,7 +1563,7 @@
       }
     },
     {
-      "bids": "sub-p038/nirs/sub-p038_task-tablesetting_nirs.snirf",
+      "bids": "sub-022/ses-exp/nirs/sub-022_ses-exp_task-tablesetting_acq-preexe_nirs.snirf",
       "format": "nirx",
       "n_times_src": 2445,
       "n_times_out": 2445,
@@ -1605,7 +1605,7 @@
       }
     },
     {
-      "bids": "sub-p039/nirs/sub-p039_task-tablesetting_nirs.snirf",
+      "bids": "sub-022/ses-exp/nirs/sub-022_ses-exp_task-tablesetting_acq-preobs_nirs.snirf",
       "format": "nirx",
       "n_times_src": 2873,
       "n_times_out": 2873,
@@ -1647,7 +1647,7 @@
       }
     },
     {
-      "bids": "sub-p040/nirs/sub-p040_task-tablesetting_nirs.snirf",
+      "bids": "sub-022/ses-exp/nirs/sub-022_ses-exp_task-tablesetting_acq-postexe_nirs.snirf",
       "format": "nirx",
       "n_times_src": 2580,
       "n_times_out": 2580,
@@ -1689,7 +1689,7 @@
       }
     },
     {
-      "bids": "sub-p041/nirs/sub-p041_task-tablesetting_nirs.snirf",
+      "bids": "sub-022/ses-exp/nirs/sub-022_ses-exp_task-tablesetting_acq-postobs_nirs.snirf",
       "format": "nirx",
       "n_times_src": 2684,
       "n_times_out": 2684,
@@ -1731,7 +1731,7 @@
       }
     },
     {
-      "bids": "sub-p042/nirs/sub-p042_task-tablesetting_nirs.snirf",
+      "bids": "sub-021/ses-exp/nirs/sub-021_ses-exp_task-tablesetting_acq-preobs_nirs.snirf",
       "format": "nirx",
       "n_times_src": 2638,
       "n_times_out": 2638,
@@ -1773,7 +1773,7 @@
       }
     },
     {
-      "bids": "sub-p043/nirs/sub-p043_task-tablesetting_nirs.snirf",
+      "bids": "sub-021/ses-exp/nirs/sub-021_ses-exp_task-tablesetting_acq-postexe_nirs.snirf",
       "format": "nirx",
       "n_times_src": 2552,
       "n_times_out": 2552,
@@ -1815,14 +1815,13 @@
       }
     },
     {
-      "bids": "sub-p044/nirs/sub-p044_task-tablesetting_nirs.snirf",
       "format": "nirx",
       "ok": false,
       "error": "ValueError: the number of columns changed from 64 to 1 at row 2661; use `usecols` to select a subset and avoid this error",
       "source_unusable": true
     },
     {
-      "bids": "sub-p045/nirs/sub-p045_task-tablesetting_nirs.snirf",
+      "bids": "sub-023/ses-ctrl/nirs/sub-023_ses-ctrl_task-tablesetting_acq-postobs_nirs.snirf",
       "format": "nirx",
       "n_times_src": 2596,
       "n_times_out": 2596,
@@ -1864,7 +1863,7 @@
       }
     },
     {
-      "bids": "sub-p046/nirs/sub-p046_task-tablesetting_nirs.snirf",
+      "bids": "sub-023/ses-exp/nirs/sub-023_ses-exp_task-tablesetting_acq-preobs_nirs.snirf",
       "format": "nirx",
       "n_times_src": 2533,
       "n_times_out": 2533,
@@ -1906,7 +1905,7 @@
       }
     },
     {
-      "bids": "sub-p047/nirs/sub-p047_task-tablesetting_nirs.snirf",
+      "bids": "sub-023/ses-exp/nirs/sub-023_ses-exp_task-tablesetting_acq-postobs_nirs.snirf",
       "format": "nirx",
       "n_times_src": 2528,
       "n_times_out": 2528,
@@ -1948,7 +1947,7 @@
       }
     },
     {
-      "bids": "sub-p048/nirs/sub-p048_task-tablesetting_nirs.snirf",
+      "bids": "sub-024/ses-exp/nirs/sub-024_ses-exp_task-tablesetting_acq-postobs_nirs.snirf",
       "format": "nirx",
       "n_times_src": 2432,
       "n_times_out": 2432,
@@ -1990,7 +1989,7 @@
       }
     },
     {
-      "bids": "sub-p049/nirs/sub-p049_task-tablesetting_nirs.snirf",
+      "bids": "sub-023/ses-exp/nirs/sub-023_ses-exp_task-tablesetting_acq-postexe_nirs.snirf",
       "format": "nirx",
       "n_times_src": 2451,
       "n_times_out": 2451,
@@ -2032,7 +2031,7 @@
       }
     },
     {
-      "bids": "sub-p050/nirs/sub-p050_task-tablesetting_nirs.snirf",
+      "bids": "sub-022/ses-ctrl/nirs/sub-022_ses-ctrl_task-tablesetting_acq-postexe_nirs.snirf",
       "format": "nirx",
       "n_times_src": 2478,
       "n_times_out": 2478,
@@ -2074,7 +2073,7 @@
       }
     },
     {
-      "bids": "sub-p051/nirs/sub-p051_task-tablesetting_nirs.snirf",
+      "bids": "sub-025/ses-exp/nirs/sub-025_ses-exp_task-tablesetting_acq-preobs_nirs.snirf",
       "format": "nirx",
       "n_times_src": 2494,
       "n_times_out": 2494,
@@ -2116,7 +2115,7 @@
       }
     },
     {
-      "bids": "sub-p052/nirs/sub-p052_task-tablesetting_nirs.snirf",
+      "bids": "sub-025/ses-exp/nirs/sub-025_ses-exp_task-tablesetting_acq-postexe_nirs.snirf",
       "format": "nirx",
       "n_times_src": 2535,
       "n_times_out": 2535,
@@ -2158,7 +2157,7 @@
       }
     },
     {
-      "bids": "sub-p053/nirs/sub-p053_task-tablesetting_nirs.snirf",
+      "bids": "sub-025/ses-exp/nirs/sub-025_ses-exp_task-tablesetting_acq-postobs_nirs.snirf",
       "format": "nirx",
       "n_times_src": 2448,
       "n_times_out": 2448,
@@ -2200,7 +2199,7 @@
       }
     },
     {
-      "bids": "sub-p054/nirs/sub-p054_task-tablesetting_nirs.snirf",
+      "bids": "sub-026/ses-exp/nirs/sub-026_ses-exp_task-tablesetting_acq-preexe_nirs.snirf",
       "format": "nirx",
       "n_times_src": 2558,
       "n_times_out": 2558,
@@ -2242,7 +2241,7 @@
       }
     },
     {
-      "bids": "sub-p055/nirs/sub-p055_task-tablesetting_nirs.snirf",
+      "bids": "sub-026/ses-exp/nirs/sub-026_ses-exp_task-tablesetting_acq-preobs_nirs.snirf",
       "format": "nirx",
       "n_times_src": 2459,
       "n_times_out": 2459,
@@ -2284,7 +2283,7 @@
       }
     },
     {
-      "bids": "sub-p056/nirs/sub-p056_task-tablesetting_nirs.snirf",
+      "bids": "sub-026/ses-exp/nirs/sub-026_ses-exp_task-tablesetting_acq-postexe_nirs.snirf",
       "format": "nirx",
       "n_times_src": 2577,
       "n_times_out": 2577,
@@ -2326,7 +2325,7 @@
       }
     },
     {
-      "bids": "sub-p057/nirs/sub-p057_task-tablesetting_nirs.snirf",
+      "bids": "sub-026/ses-exp/nirs/sub-026_ses-exp_task-tablesetting_acq-postobs_nirs.snirf",
       "format": "nirx",
       "n_times_src": 2468,
       "n_times_out": 2468,
@@ -2368,7 +2367,7 @@
       }
     },
     {
-      "bids": "sub-p058/nirs/sub-p058_task-tablesetting_nirs.snirf",
+      "bids": "sub-027/ses-ctrl/nirs/sub-027_ses-ctrl_task-tablesetting_acq-postobs_nirs.snirf",
       "format": "nirx",
       "n_times_src": 2595,
       "n_times_out": 2595,
@@ -2410,7 +2409,7 @@
       }
     },
     {
-      "bids": "sub-p059/nirs/sub-p059_task-tablesetting_nirs.snirf",
+      "bids": "sub-028/ses-exp/nirs/sub-028_ses-exp_task-tablesetting_acq-postobs_nirs.snirf",
       "format": "nirx",
       "n_times_src": 2524,
       "n_times_out": 2524,
@@ -2452,7 +2451,7 @@
       }
     },
     {
-      "bids": "sub-p060/nirs/sub-p060_task-tablesetting_nirs.snirf",
+      "bids": "sub-029/ses-exp/nirs/sub-029_ses-exp_task-tablesetting_acq-preexe_nirs.snirf",
       "format": "nirx",
       "n_times_src": 2472,
       "n_times_out": 2472,
@@ -2494,7 +2493,7 @@
       }
     },
     {
-      "bids": "sub-p061/nirs/sub-p061_task-tablesetting_nirs.snirf",
+      "bids": "sub-029/ses-ctrl/nirs/sub-029_ses-ctrl_task-tablesetting_acq-postobs_nirs.snirf",
       "format": "nirx",
       "n_times_src": 2426,
       "n_times_out": 2426,
@@ -2536,7 +2535,7 @@
       }
     },
     {
-      "bids": "sub-p062/nirs/sub-p062_task-tablesetting_nirs.snirf",
+      "bids": "sub-030/ses-ctrl/nirs/sub-030_ses-ctrl_task-tablesetting_acq-preobs_nirs.snirf",
       "format": "nirx",
       "n_times_src": 2459,
       "n_times_out": 2459,
@@ -2578,7 +2577,7 @@
       }
     },
     {
-      "bids": "sub-p063/nirs/sub-p063_task-tablesetting_nirs.snirf",
+      "bids": "sub-030/ses-ctrl/nirs/sub-030_ses-ctrl_task-tablesetting_acq-postexe_nirs.snirf",
       "format": "nirx",
       "n_times_src": 2445,
       "n_times_out": 2445,
@@ -2620,7 +2619,7 @@
       }
     },
     {
-      "bids": "sub-p064/nirs/sub-p064_task-tablesetting_nirs.snirf",
+      "bids": "sub-031/ses-ctrl/nirs/sub-031_ses-ctrl_task-tablesetting_acq-postobs_nirs.snirf",
       "format": "nirx",
       "n_times_src": 2816,
       "n_times_out": 2816,
@@ -2662,7 +2661,7 @@
       }
     },
     {
-      "bids": "sub-p065/nirs/sub-p065_task-tablesetting_nirs.snirf",
+      "bids": "sub-030/ses-exp/nirs/sub-030_ses-exp_task-tablesetting_acq-postobs_nirs.snirf",
       "format": "nirx",
       "n_times_src": 2529,
       "n_times_out": 2529,
@@ -2704,7 +2703,7 @@
       }
     },
     {
-      "bids": "sub-p066/nirs/sub-p066_task-tablesetting_nirs.snirf",
+      "bids": "sub-032/ses-exp/nirs/sub-032_ses-exp_task-tablesetting_acq-postobs_nirs.snirf",
       "format": "nirx",
       "n_times_src": 2523,
       "n_times_out": 2523,
@@ -2746,7 +2745,7 @@
       }
     },
     {
-      "bids": "sub-p067/nirs/sub-p067_task-tablesetting_nirs.snirf",
+      "bids": "sub-032/ses-exp/nirs/sub-032_ses-exp_task-tablesetting_acq-preobs_nirs.snirf",
       "format": "nirx",
       "n_times_src": 2735,
       "n_times_out": 2735,

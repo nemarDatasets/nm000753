@@ -1,6 +1,6 @@
 # Effect of acute moderate-intensity exercise on the mirror neuron system: role of cardiovascular ﬁtness
 
-This raw fNIRS dataset contains 66 table-setting recordings converted from NIRx exports to SNIRF. The paper reports 36 people. The 66 BIDS subject labels identify recordings and cannot be used to count people or pair repeated observations.
+This raw fNIRS subset contains 66 table-setting recordings from a 36-person study. The recordings form 32 provisional groups based on the original folder labels. One group may be a repeat. Participant-level analyses and train/test splits by person require confirmation from the study team.
 
 ## Source
 
@@ -10,21 +10,28 @@ Please cite the data release and [Xu et al. (2020), Frontiers in Psychology](htt
 
 ## Scope and participants
 
-The release contains 67 NIRx exports. One export has NUL padding after 2,660 complete samples and could not be converted. The other 66 provide the wavelength data and header markers used here. The original exports, alternative saturation-flag files, probe files and five images remain outside this tree.
+Mendeley version 1 contains 3,453 files with 807 distinct filenames. The same filenames occur in different directories. The original conversion used a flat collection with 67 wavelength pairs. One pair had NUL padding after 2,660 complete samples. This subset retains the 66 readable pairs out of 294 source .wl1 files. The other 228 .wl1 files, native exports, ancillary files and images are outside this distribution.
 
-The paper describes four sessions per participant, including experimental and control sessions. It gives group totals without identifying which exports belong together. All 67 NIRx headers have the same subject value. Of the 67 accompanying .inf files, 66 have identical contents and one contains only NUL bytes. The 66 configuration files also share a single subject value. The probe files and five signal quality images provide no session key.
+Both wavelength checksums together identify one source folder for each selected recording. Reading the header and wavelengths from that folder reproduces every sample in the 66 SNIRF signal matrices. Using the correct folder also resolves the apparent conflict between the header and trigger times in the flat collection.
 
-Each row in participants.tsv indexes one recording. Neither the number of distinct people represented here nor the pairing of sessions can be recovered from those fields. A verified key from the study team is needed for participant-level analysis. Splitting these recordings at random between training and test sets could put the same person in both sets.
+We grouped recordings by the participant text in the source folder names after separating the acquisition prefix and condition. The text itself is omitted for privacy. The 32 rows in participants.tsv comprise 13 groups with one recording, 11 with two, three with three, three with four and two with five. One source label has an additional suffix and shares its base and condition with another recording. We retained it separately because the source does not establish whether this is a repeat. The subset does not cover all 36 study participants.
 
 ## File layout
 
-Each `sub-*/nirs/` directory contains one SNIRF recording, its acquisition JSON, channel and event tables, an optode table and a coordinate system JSON. The root event dictionary defines the trigger column. The [instrument notes](code/acquisition/README.md) explain how to count measurement pairs.
+The 46 session directories under `sub-*/ses-*/nirs/` each contain an optode table and coordinate system JSON. Each recording has a SNIRF file, acquisition JSON, channel table and event table. The [instrument notes](code/acquisition/README.md) explain how to count measurement pairs.
 
 ## Task and events
 
-The label `tablesetting` denotes the paper's table-setting protocol, which included executing and observing actions before and after cycling or rest. The paper calls execution EXEC and observation OBS, with PRE and POST measurements around cycling (EXP) or rest (CTRL). The marker code alone cannot distinguish these conditions. The 528 events retain trigger code 1, with eight markers per recording and unspecified durations.
+`task-tablesetting` denotes the table-setting protocol. The source folders distinguish exercise (`ses-exp`) from rest (`ses-ctrl`). Acquisition labels combine timing and action.
 
-Onsets use the NIRx header sample numbers divided by the sampling frequency. The conversion notes report offsets of −16.8 to +20.7 seconds between the header and separate trigger files in 25 of 67 exports. The source does not resolve which timing is correct.
+| Acquisition | Table-setting action | Timing relative to exercise or rest |
+| --- | --- | --- |
+| preexe | Execution | Before |
+| preobs | Observation | Before |
+| postexe | Execution | After |
+| postobs | Observation | After |
+
+The source uses 前 and 后 for before and after, and exe and obs for execution and observation. The 528 events retain trigger code 1 with unspecified duration. Condition labels describe whole recordings. For all eight events in each recording, the header sample number divided by 7.8125 Hz agrees with the trigger file in the same folder. This corrected 104 onsets across 13 recordings.
 
 ## Acquisition and conversion
 
@@ -34,7 +41,7 @@ The conversion used the NIRx channel mask and retained the original sampling wit
 
 ## Quality report
 
-The [quality summary](derivatives/neuralreport/summary.json) counts all 66 recordings (6.0857 hours). The light-tier [NeuralReport](derivatives/neuralreport/report.html) uses the first three recording labels for its detailed analysis. Subject counts in these reports refer to recording labels.
+The [quality summary](derivatives/neuralreport/summary.json) and [NeuralReport](derivatives/neuralreport/report.html) describe recording quality. The detailed light-tier analysis samples the first three groups. The full inventory spans 6.0857 hours. Counts of subjects refer to provisional groups.
 
 ## Ethics
 

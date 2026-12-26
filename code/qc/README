@@ -8,9 +8,9 @@
 - Events: 528 events in 66 events.tsv; 0 after the end, 0 before the start; onset units suspect: {}.
 - Declared units are kept as released: a unit is only corrected when the source states it; otherwise "unit as released, not stated".
 
-## Channels (channels.json, recordings.tsv, PNG)
+## Channels (channels.json, recordings.tsv)
 
-- Channels per recording: {"28": 66}; subjects 66; recordings per subject {"1": 66}.
+- Channels per recording: {"28": 66}; 32 provisional groups with one to five recordings each.
 - Sources used {"7": 66}, detectors used {"8": 66}, S-D pairs {"14": 66}, wavelengths {"760,850": 66}.
 - Channel types: {"raw": 1848}; short channels (pairs per recording): {"0": 66} ({"3D distance < 15 mm": 66}).
 - Layout: CONSISTENT (1 layouts, main layout in 1.0 of recordings).

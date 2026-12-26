@@ -1,5 +1,5 @@
 {
   "participant_id": {
-    "Description": "Recording label for one SNIRF file. The source uses a constant subject field across exports. Multiple labels may refer to the same person, so these rows cannot establish independent participants or identify paired sessions."
+    "Description": "Pseudonym for an exact source folder label shared across recordings. One suffixed label remains separate pending confirmation. The 32 groups are provisional and may include a repeat."
   }
 }

@@ -4,7 +4,7 @@
  "checked": 66,
  "files": [
   {
-   "file": "sub-p001/nirs/sub-p001_task-tablesetting_nirs.snirf",
+   "file": "sub-001/ses-exp/nirs/sub-001_ses-exp_task-tablesetting_acq-postexe_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
@@ -31,7 +31,7 @@
    "problems": []
   },
   {
-   "file": "sub-p002/nirs/sub-p002_task-tablesetting_nirs.snirf",
+   "file": "sub-001/ses-exp/nirs/sub-001_ses-exp_task-tablesetting_acq-postobs_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
@@ -58,7 +58,7 @@
    "problems": []
   },
   {
-   "file": "sub-p003/nirs/sub-p003_task-tablesetting_nirs.snirf",
+   "file": "sub-001/ses-ctrl/nirs/sub-001_ses-ctrl_task-tablesetting_acq-postobs_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
@@ -85,7 +85,7 @@
    "problems": []
   },
   {
-   "file": "sub-p004/nirs/sub-p004_task-tablesetting_nirs.snirf",
+   "file": "sub-001/ses-ctrl/nirs/sub-001_ses-ctrl_task-tablesetting_acq-preexe_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
@@ -112,7 +112,7 @@
    "problems": []
   },
   {
-   "file": "sub-p005/nirs/sub-p005_task-tablesetting_nirs.snirf",
+   "file": "sub-002/ses-ctrl/nirs/sub-002_ses-ctrl_task-tablesetting_acq-postobs_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
@@ -139,7 +139,7 @@
    "problems": []
   },
   {
-   "file": "sub-p006/nirs/sub-p006_task-tablesetting_nirs.snirf",
+   "file": "sub-003/ses-exp/nirs/sub-003_ses-exp_task-tablesetting_acq-postobs_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
@@ -166,7 +166,7 @@
    "problems": []
   },
   {
-   "file": "sub-p007/nirs/sub-p007_task-tablesetting_nirs.snirf",
+   "file": "sub-004/ses-ctrl/nirs/sub-004_ses-ctrl_task-tablesetting_acq-postobs_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
@@ -193,7 +193,7 @@
    "problems": []
   },
   {
-   "file": "sub-p008/nirs/sub-p008_task-tablesetting_nirs.snirf",
+   "file": "sub-003/ses-ctrl/nirs/sub-003_ses-ctrl_task-tablesetting_acq-postexe_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
@@ -220,7 +220,7 @@
    "problems": []
   },
   {
-   "file": "sub-p009/nirs/sub-p009_task-tablesetting_nirs.snirf",
+   "file": "sub-005/ses-ctrl/nirs/sub-005_ses-ctrl_task-tablesetting_acq-postobs_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
@@ -247,7 +247,7 @@
    "problems": []
   },
   {
-   "file": "sub-p010/nirs/sub-p010_task-tablesetting_nirs.snirf",
+   "file": "sub-006/ses-ctrl/nirs/sub-006_ses-ctrl_task-tablesetting_acq-postobs_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
@@ -274,7 +274,7 @@
    "problems": []
   },
   {
-   "file": "sub-p011/nirs/sub-p011_task-tablesetting_nirs.snirf",
+   "file": "sub-007/ses-ctrl/nirs/sub-007_ses-ctrl_task-tablesetting_acq-preobs_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
@@ -301,7 +301,7 @@
    "problems": []
   },
   {
-   "file": "sub-p012/nirs/sub-p012_task-tablesetting_nirs.snirf",
+   "file": "sub-008/ses-exp/nirs/sub-008_ses-exp_task-tablesetting_acq-postobs_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
@@ -328,7 +328,7 @@
    "problems": []
   },
   {
-   "file": "sub-p013/nirs/sub-p013_task-tablesetting_nirs.snirf",
+   "file": "sub-009/ses-exp/nirs/sub-009_ses-exp_task-tablesetting_acq-postobs_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
@@ -355,7 +355,7 @@
    "problems": []
   },
   {
-   "file": "sub-p014/nirs/sub-p014_task-tablesetting_nirs.snirf",
+   "file": "sub-008/ses-ctrl/nirs/sub-008_ses-ctrl_task-tablesetting_acq-postobs_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
@@ -382,7 +382,7 @@
    "problems": []
   },
   {
-   "file": "sub-p015/nirs/sub-p015_task-tablesetting_nirs.snirf",
+   "file": "sub-010/ses-ctrl/nirs/sub-010_ses-ctrl_task-tablesetting_acq-postobs_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
@@ -409,7 +409,7 @@
    "problems": []
   },
   {
-   "file": "sub-p016/nirs/sub-p016_task-tablesetting_nirs.snirf",
+   "file": "sub-009/ses-ctrl/nirs/sub-009_ses-ctrl_task-tablesetting_acq-postexe_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
@@ -436,7 +436,7 @@
    "problems": []
   },
   {
-   "file": "sub-p017/nirs/sub-p017_task-tablesetting_nirs.snirf",
+   "file": "sub-011/ses-exp/nirs/sub-011_ses-exp_task-tablesetting_acq-postobs_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
@@ -463,7 +463,7 @@
    "problems": []
   },
   {
-   "file": "sub-p018/nirs/sub-p018_task-tablesetting_nirs.snirf",
+   "file": "sub-012/ses-ctrl/nirs/sub-012_ses-ctrl_task-tablesetting_acq-postobs_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
@@ -490,7 +490,7 @@
    "problems": []
   },
   {
-   "file": "sub-p019/nirs/sub-p019_task-tablesetting_nirs.snirf",
+   "file": "sub-013/ses-ctrl/nirs/sub-013_ses-ctrl_task-tablesetting_acq-postobs_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
@@ -517,7 +517,7 @@
    "problems": []
   },
   {
-   "file": "sub-p020/nirs/sub-p020_task-tablesetting_nirs.snirf",
+   "file": "sub-014/ses-exp/nirs/sub-014_ses-exp_task-tablesetting_acq-postobs_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
@@ -544,7 +544,7 @@
    "problems": []
   },
   {
-   "file": "sub-p021/nirs/sub-p021_task-tablesetting_nirs.snirf",
+   "file": "sub-015/ses-ctrl/nirs/sub-015_ses-ctrl_task-tablesetting_acq-postobs_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
@@ -571,7 +571,7 @@
    "problems": []
   },
   {
-   "file": "sub-p022/nirs/sub-p022_task-tablesetting_nirs.snirf",
+   "file": "sub-015/ses-ctrl/nirs/sub-015_ses-ctrl_task-tablesetting_acq-preobs_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
@@ -598,7 +598,7 @@
    "problems": []
   },
   {
-   "file": "sub-p023/nirs/sub-p023_task-tablesetting_nirs.snirf",
+   "file": "sub-013/ses-exp/nirs/sub-013_ses-exp_task-tablesetting_acq-postobs_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
@@ -625,7 +625,7 @@
    "problems": []
   },
   {
-   "file": "sub-p024/nirs/sub-p024_task-tablesetting_nirs.snirf",
+   "file": "sub-012/ses-exp/nirs/sub-012_ses-exp_task-tablesetting_acq-postobs_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
@@ -652,7 +652,7 @@
    "problems": []
   },
   {
-   "file": "sub-p025/nirs/sub-p025_task-tablesetting_nirs.snirf",
+   "file": "sub-016/ses-exp/nirs/sub-016_ses-exp_task-tablesetting_acq-postexe_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
@@ -679,7 +679,7 @@
    "problems": []
   },
   {
-   "file": "sub-p026/nirs/sub-p026_task-tablesetting_nirs.snirf",
+   "file": "sub-017/ses-ctrl/nirs/sub-017_ses-ctrl_task-tablesetting_acq-postobs_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
@@ -706,7 +706,7 @@
    "problems": []
   },
   {
-   "file": "sub-p027/nirs/sub-p027_task-tablesetting_nirs.snirf",
+   "file": "sub-014/ses-ctrl/nirs/sub-014_ses-ctrl_task-tablesetting_acq-postobs_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
@@ -733,7 +733,7 @@
    "problems": []
   },
   {
-   "file": "sub-p028/nirs/sub-p028_task-tablesetting_nirs.snirf",
+   "file": "sub-018/ses-exp/nirs/sub-018_ses-exp_task-tablesetting_acq-postexe_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
@@ -760,7 +760,7 @@
    "problems": []
   },
   {
-   "file": "sub-p029/nirs/sub-p029_task-tablesetting_nirs.snirf",
+   "file": "sub-011/ses-ctrl/nirs/sub-011_ses-ctrl_task-tablesetting_acq-postobs_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
@@ -787,7 +787,7 @@
    "problems": []
   },
   {
-   "file": "sub-p030/nirs/sub-p030_task-tablesetting_nirs.snirf",
+   "file": "sub-019/ses-exp/nirs/sub-019_ses-exp_task-tablesetting_acq-postexe_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
@@ -814,7 +814,7 @@
    "problems": []
   },
   {
-   "file": "sub-p031/nirs/sub-p031_task-tablesetting_nirs.snirf",
+   "file": "sub-019/ses-exp/nirs/sub-019_ses-exp_task-tablesetting_acq-postobs_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
@@ -841,7 +841,7 @@
    "problems": []
   },
   {
-   "file": "sub-p032/nirs/sub-p032_task-tablesetting_nirs.snirf",
+   "file": "sub-020/ses-exp/nirs/sub-020_ses-exp_task-tablesetting_acq-postexe_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
@@ -868,7 +868,7 @@
    "problems": []
   },
   {
-   "file": "sub-p033/nirs/sub-p033_task-tablesetting_nirs.snirf",
+   "file": "sub-020/ses-exp/nirs/sub-020_ses-exp_task-tablesetting_acq-postobs_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
@@ -895,7 +895,7 @@
    "problems": []
   },
   {
-   "file": "sub-p034/nirs/sub-p034_task-tablesetting_nirs.snirf",
+   "file": "sub-020/ses-ctrl/nirs/sub-020_ses-ctrl_task-tablesetting_acq-postobs_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
@@ -922,7 +922,7 @@
    "problems": []
   },
   {
-   "file": "sub-p035/nirs/sub-p035_task-tablesetting_nirs.snirf",
+   "file": "sub-021/ses-ctrl/nirs/sub-021_ses-ctrl_task-tablesetting_acq-postobs_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
@@ -949,7 +949,7 @@
    "problems": []
   },
   {
-   "file": "sub-p036/nirs/sub-p036_task-tablesetting_nirs.snirf",
+   "file": "sub-021/ses-ctrl/nirs/sub-021_ses-ctrl_task-tablesetting_acq-preobs_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
@@ -976,7 +976,7 @@
    "problems": []
   },
   {
-   "file": "sub-p037/nirs/sub-p037_task-tablesetting_nirs.snirf",
+   "file": "sub-021/ses-ctrl/nirs/sub-021_ses-ctrl_task-tablesetting_acq-postexe_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
@@ -1003,7 +1003,7 @@
    "problems": []
   },
   {
-   "file": "sub-p038/nirs/sub-p038_task-tablesetting_nirs.snirf",
+   "file": "sub-022/ses-exp/nirs/sub-022_ses-exp_task-tablesetting_acq-preexe_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
@@ -1030,7 +1030,7 @@
    "problems": []
   },
   {
-   "file": "sub-p039/nirs/sub-p039_task-tablesetting_nirs.snirf",
+   "file": "sub-022/ses-exp/nirs/sub-022_ses-exp_task-tablesetting_acq-preobs_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
@@ -1057,7 +1057,7 @@
    "problems": []
   },
   {
-   "file": "sub-p040/nirs/sub-p040_task-tablesetting_nirs.snirf",
+   "file": "sub-022/ses-exp/nirs/sub-022_ses-exp_task-tablesetting_acq-postexe_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
@@ -1084,7 +1084,7 @@
    "problems": []
   },
   {
-   "file": "sub-p041/nirs/sub-p041_task-tablesetting_nirs.snirf",
+   "file": "sub-022/ses-exp/nirs/sub-022_ses-exp_task-tablesetting_acq-postobs_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
@@ -1111,7 +1111,7 @@
    "problems": []
   },
   {
-   "file": "sub-p042/nirs/sub-p042_task-tablesetting_nirs.snirf",
+   "file": "sub-021/ses-exp/nirs/sub-021_ses-exp_task-tablesetting_acq-preobs_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
@@ -1138,7 +1138,7 @@
    "problems": []
   },
   {
-   "file": "sub-p043/nirs/sub-p043_task-tablesetting_nirs.snirf",
+   "file": "sub-021/ses-exp/nirs/sub-021_ses-exp_task-tablesetting_acq-postexe_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
@@ -1165,7 +1165,7 @@
    "problems": []
   },
   {
-   "file": "sub-p045/nirs/sub-p045_task-tablesetting_nirs.snirf",
+   "file": "sub-023/ses-ctrl/nirs/sub-023_ses-ctrl_task-tablesetting_acq-postobs_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
@@ -1192,7 +1192,7 @@
    "problems": []
   },
   {
-   "file": "sub-p046/nirs/sub-p046_task-tablesetting_nirs.snirf",
+   "file": "sub-023/ses-exp/nirs/sub-023_ses-exp_task-tablesetting_acq-preobs_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
@@ -1219,7 +1219,7 @@
    "problems": []
   },
   {
-   "file": "sub-p047/nirs/sub-p047_task-tablesetting_nirs.snirf",
+   "file": "sub-023/ses-exp/nirs/sub-023_ses-exp_task-tablesetting_acq-postobs_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
@@ -1246,7 +1246,7 @@
    "problems": []
   },
   {
-   "file": "sub-p048/nirs/sub-p048_task-tablesetting_nirs.snirf",
+   "file": "sub-024/ses-exp/nirs/sub-024_ses-exp_task-tablesetting_acq-postobs_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
@@ -1273,7 +1273,7 @@
    "problems": []
   },
   {
-   "file": "sub-p049/nirs/sub-p049_task-tablesetting_nirs.snirf",
+   "file": "sub-023/ses-exp/nirs/sub-023_ses-exp_task-tablesetting_acq-postexe_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
@@ -1300,7 +1300,7 @@
    "problems": []
   },
   {
-   "file": "sub-p050/nirs/sub-p050_task-tablesetting_nirs.snirf",
+   "file": "sub-022/ses-ctrl/nirs/sub-022_ses-ctrl_task-tablesetting_acq-postexe_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
@@ -1327,7 +1327,7 @@
    "problems": []
   },
   {
-   "file": "sub-p051/nirs/sub-p051_task-tablesetting_nirs.snirf",
+   "file": "sub-025/ses-exp/nirs/sub-025_ses-exp_task-tablesetting_acq-preobs_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
@@ -1354,7 +1354,7 @@
    "problems": []
   },
   {
-   "file": "sub-p052/nirs/sub-p052_task-tablesetting_nirs.snirf",
+   "file": "sub-025/ses-exp/nirs/sub-025_ses-exp_task-tablesetting_acq-postexe_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
@@ -1381,7 +1381,7 @@
    "problems": []
   },
   {
-   "file": "sub-p053/nirs/sub-p053_task-tablesetting_nirs.snirf",
+   "file": "sub-025/ses-exp/nirs/sub-025_ses-exp_task-tablesetting_acq-postobs_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
@@ -1408,7 +1408,7 @@
    "problems": []
   },
   {
-   "file": "sub-p054/nirs/sub-p054_task-tablesetting_nirs.snirf",
+   "file": "sub-026/ses-exp/nirs/sub-026_ses-exp_task-tablesetting_acq-preexe_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
@@ -1435,7 +1435,7 @@
    "problems": []
   },
   {
-   "file": "sub-p055/nirs/sub-p055_task-tablesetting_nirs.snirf",
+   "file": "sub-026/ses-exp/nirs/sub-026_ses-exp_task-tablesetting_acq-preobs_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
@@ -1462,7 +1462,7 @@
    "problems": []
   },
   {
-   "file": "sub-p056/nirs/sub-p056_task-tablesetting_nirs.snirf",
+   "file": "sub-026/ses-exp/nirs/sub-026_ses-exp_task-tablesetting_acq-postexe_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
@@ -1489,7 +1489,7 @@
    "problems": []
   },
   {
-   "file": "sub-p057/nirs/sub-p057_task-tablesetting_nirs.snirf",
+   "file": "sub-026/ses-exp/nirs/sub-026_ses-exp_task-tablesetting_acq-postobs_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
@@ -1516,7 +1516,7 @@
    "problems": []
   },
   {
-   "file": "sub-p058/nirs/sub-p058_task-tablesetting_nirs.snirf",
+   "file": "sub-027/ses-ctrl/nirs/sub-027_ses-ctrl_task-tablesetting_acq-postobs_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
@@ -1543,7 +1543,7 @@
    "problems": []
   },
   {
-   "file": "sub-p059/nirs/sub-p059_task-tablesetting_nirs.snirf",
+   "file": "sub-028/ses-exp/nirs/sub-028_ses-exp_task-tablesetting_acq-postobs_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
@@ -1570,7 +1570,7 @@
    "problems": []
   },
   {
-   "file": "sub-p060/nirs/sub-p060_task-tablesetting_nirs.snirf",
+   "file": "sub-029/ses-exp/nirs/sub-029_ses-exp_task-tablesetting_acq-preexe_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
@@ -1597,7 +1597,7 @@
    "problems": []
   },
   {
-   "file": "sub-p061/nirs/sub-p061_task-tablesetting_nirs.snirf",
+   "file": "sub-029/ses-ctrl/nirs/sub-029_ses-ctrl_task-tablesetting_acq-postobs_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
@@ -1624,7 +1624,7 @@
    "problems": []
   },
   {
-   "file": "sub-p062/nirs/sub-p062_task-tablesetting_nirs.snirf",
+   "file": "sub-030/ses-ctrl/nirs/sub-030_ses-ctrl_task-tablesetting_acq-preobs_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
@@ -1651,7 +1651,7 @@
    "problems": []
   },
   {
-   "file": "sub-p063/nirs/sub-p063_task-tablesetting_nirs.snirf",
+   "file": "sub-030/ses-ctrl/nirs/sub-030_ses-ctrl_task-tablesetting_acq-postexe_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
@@ -1678,7 +1678,7 @@
    "problems": []
   },
   {
-   "file": "sub-p064/nirs/sub-p064_task-tablesetting_nirs.snirf",
+   "file": "sub-031/ses-ctrl/nirs/sub-031_ses-ctrl_task-tablesetting_acq-postobs_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
@@ -1705,7 +1705,7 @@
    "problems": []
   },
   {
-   "file": "sub-p065/nirs/sub-p065_task-tablesetting_nirs.snirf",
+   "file": "sub-030/ses-exp/nirs/sub-030_ses-exp_task-tablesetting_acq-postobs_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
@@ -1732,7 +1732,7 @@
    "problems": []
   },
   {
-   "file": "sub-p066/nirs/sub-p066_task-tablesetting_nirs.snirf",
+   "file": "sub-032/ses-exp/nirs/sub-032_ses-exp_task-tablesetting_acq-postobs_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
@@ -1759,7 +1759,7 @@
    "problems": []
   },
   {
-   "file": "sub-p067/nirs/sub-p067_task-tablesetting_nirs.snirf",
+   "file": "sub-032/ses-exp/nirs/sub-032_ses-exp_task-tablesetting_acq-preobs_nirs.snirf",
    "warnings": [
     "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
    ],
