@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Effect of acute moderate-intensity exercise on the mirror neuron system: role of cardiovascular ﬁtness",
-  "description": "Raw fNIRS recordings of a table-setting action execution and observation task, collected before and after acute moderate-intensity exercise or rest to study the mirror neuron system and the role of cardiovascular fitness. This BIDS subset holds 66 recordings grouped into 32 provisional participant groups (based on original folder labels; one group may be a repeat), from a 36-person study. The subset does not cover all 36 participants, and participant-level analyses or person-level train/test splits require confirmation from the study team. Each recording has 28 continuous-wave channels at 760 and 850 nm, covering frontal and parietal sensorimotor regions.",
-  "methods_description": "fNIRS was recorded with a NIRSport system at 7.8125 Hz using 14 source-detector pairs (28 channels at 760 and 850 nm), with the cap centered at Cz over the left inferior frontal gyrus, premotor cortex and parietal regions. Participants performed table-setting execution and observation before and after exercise or rest. Data were converted from NIRx to SNIRF/BIDS without filtering or resampling.",
+  "description": "Raw fNIRS recordings from a table-setting action execution and observation task, used to study the effect of acute moderate-intensity exercise on the mirror neuron system and the role of cardiovascular fitness. The subset has 66 NIRSport recordings (28 channels each, 7.8125 Hz) in 46 sessions. It comes from a 36-person study but does not cover all 36 participants. Recordings were made before and after exercise or rest and grouped into 32 provisional participants, so participant-level analyses need confirmation from the study team. Frontal, premotor and parietal cortical coverage is described.",
+  "methods_description": "fNIRS was recorded with a NIRSport system, using seven sources and eight detectors that formed 14 measurement pairs. Each pair gave continuous-wave amplitude channels at 760 and 850 nm, so each recording had 28 channels. Sampling was at 7.8125 Hz. Participants performed table-setting execution and observation tasks before and after exercise (ses-exp) or rest (ses-ctrl). Data were converted from NIRx to BIDS-NIRS/SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -17,9 +17,6 @@
       "term": "mirror neuron system"
     },
     {
-      "term": "mirror neurons"
-    },
-    {
       "term": "acute exercise"
     },
     {
@@ -30,15 +27,6 @@
     },
     {
       "term": "action execution"
-    },
-    {
-      "term": "table-setting"
-    },
-    {
-      "term": "near-infrared spectroscopy"
-    },
-    {
-      "term": "motor cortex"
     },
     {
       "term": "Exercise",
@@ -97,5 +85,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "c71e98e9adf4a5e9438203824a7924a9ed3ffbdcaf7dc0de43c03ab33f738f11"
+  "source_hash": "3fbd0efdd69a5d4701378b50aa1c8f73339b3321a8d82b49310f04258d28ed86"
 }
