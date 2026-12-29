@@ -1,5 +1,5 @@
 {
   "participant_id": {
-    "Description": "Pseudonym for an exact source folder label shared across recordings. One suffixed label remains separate pending confirmation. The 32 groups are provisional and may include a repeat."
+    "Description": "Participant label, a neutral number. The 32 groups are provisional and may include a repeat."
   }
 }

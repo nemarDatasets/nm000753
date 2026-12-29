@@ -2795,7 +2795,7 @@
     }
   ],
   "subject_rules": {
-    "auto:folder": 67
+    "auto": 67
   },
   "subjects": 66,
   "subjects_census": "unknown",

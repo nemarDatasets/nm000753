@@ -1,6 +1,6 @@
 # Effect of acute moderate-intensity exercise on the mirror neuron system: role of cardiovascular ﬁtness
 
-This raw fNIRS subset contains 66 table-setting recordings from a 36-person study. The recordings form 32 provisional groups based on the original folder labels. One group may be a repeat. Participant-level analyses and train/test splits by person require confirmation from the study team.
+This raw fNIRS subset contains 66 table-setting recordings from a 36-person study. The recordings form 32 provisional participant groups. One group may be a repeat. Participant-level analyses and train/test splits by person require confirmation from the study team.
 
 ## Source
 
@@ -14,7 +14,7 @@ Mendeley version 1 contains 3,453 files with 807 distinct filenames. The same fi
 
 Both wavelength checksums together identify one source folder for each selected recording. Reading the header and wavelengths from that folder reproduces every sample in the 66 SNIRF signal matrices. Using the correct folder also resolves the apparent conflict between the header and trigger times in the flat collection.
 
-We grouped recordings by the participant text in the source folder names after separating the acquisition prefix and condition. The text itself is omitted for privacy. The 32 rows in participants.tsv comprise 13 groups with one recording, 11 with two, three with three, three with four and two with five. One source label has an additional suffix and shares its base and condition with another recording. We retained it separately because the source does not establish whether this is a repeat. The subset does not cover all 36 study participants.
+The recordings are grouped by participant as far as the source allows, and the labels in this copy are neutral numbers. The 32 rows in participants.tsv comprise 13 groups with one recording, 11 with two, three with three, three with four and two with five. One recording may be a repeat of another one with the same condition. We retained it separately because the source does not establish this. The subset does not cover all 36 study participants.
 
 ## File layout
 

@@ -1,4 +1,5 @@
 1.0.18	2026-12-26
+  - README and participants.json: wording on the participant groups.
   - Corrected the source inventory and identified the subset by matching both wavelengths in each original folder.
   - Grouped 66 recordings under 32 provisional labels and documented the unresolved repeat and the 36-person study.
   - Added exercise, control, phase and action labels. Corrected 104 onsets in 13 SNIRF files and their event tables.

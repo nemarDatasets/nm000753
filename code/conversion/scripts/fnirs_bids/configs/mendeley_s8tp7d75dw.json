@@ -1,12 +1,12 @@
 {
   "paper_doi": "10.3389/fpsyg.2020.00312",
   "participants_note": [
-    "Use the source directory hierarchy. The 66 retained recordings have 32 provisional groups in a study of 36 people."
+    "The 66 retained recordings have 32 provisional groups in a study of 36 people."
   ],
   "events_note": "Use the header and trigger file in the same folder as both wavelengths. Eight onsets per recording, trigger code 1.",
   "not_converted_note": "The subset retains 66 of 294 source .wl1 files with their matching .wl2 files. Native files and images remain upstream.",
   "known_gaps": [
-    "One suffixed label may denote a repeat.",
+    "One recording may be a repeat.",
     "One of the 67 originally selected pairs contains NUL padding."
   ]
 }
