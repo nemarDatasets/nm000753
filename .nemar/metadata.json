@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Effect of acute moderate-intensity exercise on the mirror neuron system: role of cardiovascular ﬁtness",
-  "description": "Raw fNIRS recordings from a table-setting action execution and observation task, used to study the effect of acute moderate-intensity exercise on the mirror neuron system and the role of cardiovascular fitness. The subset has 66 NIRSport recordings (28 channels each, 7.8125 Hz) in 46 sessions. It comes from a 36-person study but does not cover all 36 participants. Recordings were made before and after exercise or rest and grouped into 32 provisional participants, so participant-level analyses need confirmation from the study team. Frontal, premotor and parietal cortical coverage is described.",
-  "methods_description": "fNIRS was recorded with a NIRSport system, using seven sources and eight detectors that formed 14 measurement pairs. Each pair gave continuous-wave amplitude channels at 760 and 850 nm, so each recording had 28 channels. Sampling was at 7.8125 Hz. Participants performed table-setting execution and observation tasks before and after exercise (ses-exp) or rest (ses-ctrl). Data were converted from NIRx to BIDS-NIRS/SNIRF without filtering or resampling.",
+  "description": "Raw fNIRS recordings of a table-setting action execution and observation task, used to study how acute moderate-intensity exercise affects the mirror neuron system and the role of cardiovascular fitness. The subset contains 66 recordings in 32 provisional participant groups, drawn from a 36-person study. Recordings were acquired before and after exercise or rest with a NIRSport system, and are converted to BIDS-NIRS (SNIRF) format.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRSport system at 7.8125 Hz and wavelengths of 760 and 850 nm. Each recording has 14 source-detector pairs, giving 28 channels, with the cap centered at Cz over left inferior frontal, premotor and parietal regions. Participants performed table-setting execution and observation tasks before and after exercise (ses-exp) or rest (ses-ctrl). Source files were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -72,7 +72,7 @@
     "nirs"
   ],
   "sizes": [
-    "131 MB (227 files)"
+    "41.73 MB (67 files)"
   ],
   "formats": [
     ".html",
@@ -85,5 +85,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "3fbd0efdd69a5d4701378b50aa1c8f73339b3321a8d82b49310f04258d28ed86"
+  "source_hash": "82c240833a3c4ac4e40665638d4f46eb746689e9124e2fa573fb878fd9d76d4f"
 }
