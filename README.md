@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000753-blue)](https://doi.org/10.82901/nemar.nm000753)
+
 # Effect of acute moderate-intensity exercise on the mirror neuron system: role of cardiovascular ﬁtness
 
 This raw fNIRS subset contains 66 table-setting recordings from a 36-person study. The recordings form 32 provisional participant groups. One group may be a repeat. Participant-level analyses and train/test splits by person require confirmation from the study team.
